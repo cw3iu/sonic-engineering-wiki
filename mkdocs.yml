@@ -1,0 +1,53 @@
+site_name: Sonic Engineering Wiki
+use_directory_urls: false
+site_description: Sound is energy. The official wiki of the Sonic Engineering mod.
+theme:
+  name: material
+  palette:
+    - scheme: slate
+      primary: cyan
+      accent: light blue
+  features:
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+markdown_extensions:
+  - admonition
+  - tables
+  - attr_list
+  - md_in_html
+  - toc:
+      permalink: true
+extra_css:
+  - stylesheets/extra.css
+nav:
+  - "Home": index.md
+  - "Getting Started": getting-started.md
+  - "Power":
+      - "Sound & Power": power/sound.md
+      - "Collectors, Storage & Cables": power/network.md
+      - "Generators": power/generators.md
+  - "Machines":
+      - "Overview": machines/index.md
+      - "Sonic Crusher": machines/sonic_crusher.md
+      - "Sonic Press": machines/sonic_press.md
+      - "Sonic Smelter": machines/sonic_smelter.md
+      - "Sonic Sawmill": machines/sonic_sawmill.md
+      - "Sonic Compressor": machines/sonic_compressor.md
+      - "Sonic Centrifuge": machines/sonic_centrifuge.md
+      - "Sonic Alloyer": machines/sonic_alloyer.md
+      - "Crystal Chamber": machines/crystal_chamber.md
+      - "Utility Machines": machines/utility.md
+  - "Resonant Infuser": infuser.md
+  - "Resonance Fusion": fusion.md
+  - "Ores & Materials": ores.md
+  - "Gear":
+      - "Tools": gear/tools.md
+      - "Armor": gear/armor.md
+      - "Jetpack": gear/jetpack.md
+      - "Cells, Magnet, Wrench & Scanner": gear/gadgets.md
+  - "Pipes, Upgrades & Sides": logistics.md
+  - "Silence & Scanning": sound-control.md
+  - "For Modpack Makers": modpacks.md
+  - "FAQ": faq.md
