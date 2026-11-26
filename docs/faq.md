@@ -18,7 +18,7 @@ Loud audible sources (sound power 10 and up) attract monsters. Hide them (sneak 
 Yes. Collectors, generators and batteries push FE into any energy cable, and machines accept FE from any source.
 
 **How do I change a recipe?**
-See [For Modpack Makers](modpacks.md): KubeJS or the config datapack.
+See [For Modpack Makers](kubejs.md): KubeJS or the config datapack.
 
 **My tools stopped working.**
 Resonance tools run only on power. Bring them near a Collector, generator, battery or Tower, carry a Resonance Cell, or use a Player Transmitter.

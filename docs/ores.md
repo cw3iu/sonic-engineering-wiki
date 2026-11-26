@@ -19,7 +19,7 @@ Six more ores. Cobaltine (blue metal): deep Overworld, Y -64 to 20. Auralite (go
 | <span class="chip" title="Scorchite Ore"><img src="img/sonic_engineering__scorchite_ore.png" width="32" height="32" alt="">Scorchite Ore</span> | Nether | Y 10 to 110 | 7 veins/chunk, size 6 | <span class="chip" title="Raw Scorchite"><img src="img/sonic_engineering__raw_scorchite.png" width="32" height="32" alt="">Raw Scorchite</span> |
 | <span class="chip" title="Nebulite Ore"><img src="img/sonic_engineering__nebulite_ore.png" width="32" height="32" alt="">Nebulite Ore</span> | End | Y 0 to 80 | 5 veins/chunk, size 4 | <span class="chip" title="Nebulite Gem"><img src="img/sonic_engineering__nebulite_gem.png" width="32" height="32" alt="">Nebulite Gem</span> |
 
-Every ore also has a deepslate version where it reaches below Y 0. Ore generation can be turned off with the [config datapack](modpacks.md#turn-off-ore-generation).
+Every ore also has a deepslate version where it reaches below Y 0. Ore generation can be turned off with the [config datapack](kubejs.md#turn-off-ore-generation).
 
 ## Processing
 
