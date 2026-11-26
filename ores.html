@@ -1,0 +1,1606 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Sound is energy. The official wiki of the Sonic Engineering mod.">
+      
+      
+      
+      
+        <link rel="prev" href="fusion.html">
+      
+      
+        <link rel="next" href="gear/tools.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Ores & Materials - Sonic Engineering Wiki</title>
+      
+    
+    
+      <link rel="stylesheet" href="assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="stylesheets/extra.css">
+    
+    <script>__md_scope=new URL(".",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="cyan" data-md-color-accent="light-blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#ores-materials" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="index.html" title="Sonic Engineering Wiki" class="md-header__button md-logo" aria-label="Sonic Engineering Wiki" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Sonic Engineering Wiki
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Ores & Materials
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="cyan" data-md-color-accent="light-blue"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="index.html" title="Sonic Engineering Wiki" class="md-nav__button md-logo" aria-label="Sonic Engineering Wiki" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Sonic Engineering Wiki
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="getting-started.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Power
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Power
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="power/sound.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sound & Power
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="power/network.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Collectors, Storage & Cables
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="power/generators.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Generators
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Machines
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Machines
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="machines/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="machines/sonic_crusher.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Crusher
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="machines/sonic_press.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Press
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="machines/sonic_smelter.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Smelter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="machines/sonic_sawmill.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Sawmill
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="machines/sonic_compressor.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Compressor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="machines/sonic_centrifuge.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Centrifuge
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="machines/sonic_alloyer.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Alloyer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="machines/crystal_chamber.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Crystal Chamber
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="machines/utility.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Utility Machines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="infuser.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resonant Infuser
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="fusion.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resonance Fusion
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ores & Materials
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="ores.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ores & Materials
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#where-to-find-them" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where to find them
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#processing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Processing
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#materials" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Materials
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gear
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Gear
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="gear/tools.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tools
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="gear/armor.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Armor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="gear/jetpack.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jetpack
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="gear/gadgets.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cells, Magnet, Wrench & Scanner
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="logistics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipes, Upgrades & Sides
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="sound-control.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Silence & Scanning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="kubejs.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    KubeJS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="faq.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FAQ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#where-to-find-them" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Where to find them
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#processing" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Processing
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#materials" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Materials
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="ores-materials">Ores &amp; Materials<a class="headerlink" href="#ores-materials" title="Permanent link">&para;</a></h1>
+<p>Four ores feed the generators and the Jetpack. Resonite (cyan): every Overworld stone layer, Y -32 to 80, very common; smelt or crush Raw Resonite into ingots. Voltite (yellow): deep down, Y -64 to 16, in deepslate and stone; drops crystals. Blazonite (orange): all over the Nether, Y 10 to 110. Stellarite (violet): End stone of the outer islands, Y 0 to 80. Crushing any ore in a Sonic Crusher gives extra.</p>
+<p>Six more ores. Cobaltine (blue metal): deep Overworld, Y -64 to 20. Auralite (golden gem): Y 0 to 64. Frostine (icy crystal): Y -20 to 100, most in cold places. Viridium (green metal): Y 0 to 80. Scorchite (crimson metal): the Nether. Nebulite (violet gem): the End. All of them also spawn in the Fractured Realms worlds. Crush ores for double output, press ingots into plates, and infuse them in the Resonant Infuser.</p>
+<h2 id="where-to-find-them">Where to find them<a class="headerlink" href="#where-to-find-them" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Ore</th>
+<th>Dimension</th>
+<th>Height</th>
+<th>Amount</th>
+<th>Drops</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="chip" title="Resonite Ore"><img src="img/sonic_engineering__resonite_ore.png" width="32" height="32" alt="">Resonite Ore</span></td>
+<td>Overworld</td>
+<td>Y -32 to 80</td>
+<td>10 veins/chunk, size 9</td>
+<td><span class="chip" title="Raw Resonite"><img src="img/sonic_engineering__raw_resonite.png" width="32" height="32" alt="">Raw Resonite</span></td>
+</tr>
+<tr>
+<td><span class="chip" title="Voltite Ore"><img src="img/sonic_engineering__voltite_ore.png" width="32" height="32" alt="">Voltite Ore</span></td>
+<td>Overworld (deep)</td>
+<td>Y -64 to 16</td>
+<td>4 veins/chunk, size 5</td>
+<td><span class="chip" title="Voltite Crystal"><img src="img/sonic_engineering__voltite_crystal.png" width="32" height="32" alt="">Voltite Crystal</span></td>
+</tr>
+<tr>
+<td><span class="chip" title="Blazonite Ore"><img src="img/sonic_engineering__blazonite_ore.png" width="32" height="32" alt="">Blazonite Ore</span></td>
+<td>Nether</td>
+<td>Y 10 to 110</td>
+<td>9 veins/chunk, size 7</td>
+<td><span class="chip" title="Blazonite Shard"><img src="img/sonic_engineering__blazonite_shard.png" width="32" height="32" alt="">Blazonite Shard</span></td>
+</tr>
+<tr>
+<td><span class="chip" title="Stellarite Ore"><img src="img/sonic_engineering__stellarite_ore.png" width="32" height="32" alt="">Stellarite Ore</span></td>
+<td>End (outer islands)</td>
+<td>Y 0 to 80</td>
+<td>6 veins/chunk, size 5</td>
+<td><span class="chip" title="Stellarite Shard"><img src="img/sonic_engineering__stellarite_shard.png" width="32" height="32" alt="">Stellarite Shard</span></td>
+</tr>
+<tr>
+<td><span class="chip" title="Cobaltine Ore"><img src="img/sonic_engineering__cobaltine_ore.png" width="32" height="32" alt="">Cobaltine Ore</span></td>
+<td>Overworld (deep)</td>
+<td>Y -64 to 20</td>
+<td>6 veins/chunk, size 7</td>
+<td><span class="chip" title="Raw Cobaltine"><img src="img/sonic_engineering__raw_cobaltine.png" width="32" height="32" alt="">Raw Cobaltine</span></td>
+</tr>
+<tr>
+<td><span class="chip" title="Auralite Ore"><img src="img/sonic_engineering__auralite_ore.png" width="32" height="32" alt="">Auralite Ore</span></td>
+<td>Overworld</td>
+<td>Y 0 to 64</td>
+<td>4 veins/chunk, size 5</td>
+<td><span class="chip" title="Auralite Gem"><img src="img/sonic_engineering__auralite_gem.png" width="32" height="32" alt="">Auralite Gem</span></td>
+</tr>
+<tr>
+<td><span class="chip" title="Frostine Ore"><img src="img/sonic_engineering__frostine_ore.png" width="32" height="32" alt="">Frostine Ore</span></td>
+<td>Overworld (more in cold biomes)</td>
+<td>Y -20 to 100</td>
+<td>3 veins/chunk, size 6</td>
+<td><span class="chip" title="Frostine Shard"><img src="img/sonic_engineering__frostine_shard.png" width="32" height="32" alt="">Frostine Shard</span></td>
+</tr>
+<tr>
+<td><span class="chip" title="Viridium Ore"><img src="img/sonic_engineering__viridium_ore.png" width="32" height="32" alt="">Viridium Ore</span></td>
+<td>Overworld</td>
+<td>Y 0 to 80</td>
+<td>8 veins/chunk, size 8</td>
+<td><span class="chip" title="Raw Viridium"><img src="img/sonic_engineering__raw_viridium.png" width="32" height="32" alt="">Raw Viridium</span></td>
+</tr>
+<tr>
+<td><span class="chip" title="Scorchite Ore"><img src="img/sonic_engineering__scorchite_ore.png" width="32" height="32" alt="">Scorchite Ore</span></td>
+<td>Nether</td>
+<td>Y 10 to 110</td>
+<td>7 veins/chunk, size 6</td>
+<td><span class="chip" title="Raw Scorchite"><img src="img/sonic_engineering__raw_scorchite.png" width="32" height="32" alt="">Raw Scorchite</span></td>
+</tr>
+<tr>
+<td><span class="chip" title="Nebulite Ore"><img src="img/sonic_engineering__nebulite_ore.png" width="32" height="32" alt="">Nebulite Ore</span></td>
+<td>End</td>
+<td>Y 0 to 80</td>
+<td>5 veins/chunk, size 4</td>
+<td><span class="chip" title="Nebulite Gem"><img src="img/sonic_engineering__nebulite_gem.png" width="32" height="32" alt="">Nebulite Gem</span></td>
+</tr>
+</tbody>
+</table>
+<p>Every ore also has a deepslate version where it reaches below Y 0. Ore generation can be turned off with the <a href="kubejs.html#turn-off-ore-generation">config datapack</a>.</p>
+<h2 id="processing">Processing<a class="headerlink" href="#processing" title="Permanent link">&para;</a></h2>
+<ul>
+<li><strong>Smelt or blast</strong> raw metals and ores into ingots and gems.</li>
+<li><strong>Crush</strong> ores in the Sonic Crusher for <strong>double</strong> output (dust), then smelt the dust.</li>
+<li><strong>Press</strong> ingots into plates and gears in the Sonic Press.</li>
+<li><strong>Infuse</strong> materials in the <a href="infuser.html">Resonant Infuser</a> for charged and radiant versions.</li>
+</ul>
+<h2 id="materials">Materials<a class="headerlink" href="#materials" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>How to get it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="chip" title="Auralite Dust"><img src="img/sonic_engineering__auralite_dust.png" width="32" height="32" alt="">Auralite Dust</span></td>
+<td><a href="machines/sonic_crusher.html">Sonic Crusher</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Auralite Gem"><img src="img/sonic_engineering__auralite_gem.png" width="32" height="32" alt="">Auralite Gem</span></td>
+<td>Mining the ore, <a href="machines/sonic_crusher.html">Sonic Crusher</a>, <a href="machines/crystal_chamber.html">Crystal Chamber</a>, Furnace, Crafting, Blast Furnace</td>
+</tr>
+<tr>
+<td><span class="chip" title="Blazonite Dust"><img src="img/sonic_engineering__blazonite_dust.png" width="32" height="32" alt="">Blazonite Dust</span></td>
+<td><a href="machines/sonic_crusher.html">Sonic Crusher</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Blazonite Shard"><img src="img/sonic_engineering__blazonite_shard.png" width="32" height="32" alt="">Blazonite Shard</span></td>
+<td>Mining the ore, <a href="machines/sonic_crusher.html">Sonic Crusher</a>, Blast Furnace, Furnace</td>
+</tr>
+<tr>
+<td><span class="chip" title="Charged Cobaltine Ingot"><img src="img/sonic_engineering__charged_cobaltine_ingot.png" width="32" height="32" alt="">Charged Cobaltine Ingot</span></td>
+<td><a href="infuser.html">Resonant Infuser</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Cobaltine Dust"><img src="img/sonic_engineering__cobaltine_dust.png" width="32" height="32" alt="">Cobaltine Dust</span></td>
+<td><a href="machines/sonic_crusher.html">Sonic Crusher</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Cobaltine Ingot"><img src="img/sonic_engineering__cobaltine_ingot.png" width="32" height="32" alt="">Cobaltine Ingot</span></td>
+<td>Blast Furnace, Furnace, Crafting</td>
+</tr>
+<tr>
+<td><span class="chip" title="Cobaltine Plate"><img src="img/sonic_engineering__cobaltine_plate.png" width="32" height="32" alt="">Cobaltine Plate</span></td>
+<td><a href="machines/sonic_press.html">Sonic Press</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Copper Dust"><img src="img/sonic_engineering__copper_dust.png" width="32" height="32" alt="">Copper Dust</span></td>
+<td><a href="machines/sonic_crusher.html">Sonic Crusher</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Copper Plate"><img src="img/sonic_engineering__copper_plate.png" width="32" height="32" alt="">Copper Plate</span></td>
+<td><a href="machines/sonic_press.html">Sonic Press</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Ember Steel Ingot"><img src="img/sonic_engineering__ember_steel_ingot.png" width="32" height="32" alt="">Ember Steel Ingot</span></td>
+<td><a href="infuser.html">Resonant Infuser</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Frostbound Crystal"><img src="img/sonic_engineering__frostbound_crystal.png" width="32" height="32" alt="">Frostbound Crystal</span></td>
+<td><a href="infuser.html">Resonant Infuser</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Frostine Dust"><img src="img/sonic_engineering__frostine_dust.png" width="32" height="32" alt="">Frostine Dust</span></td>
+<td><a href="machines/sonic_crusher.html">Sonic Crusher</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Frostine Shard"><img src="img/sonic_engineering__frostine_shard.png" width="32" height="32" alt="">Frostine Shard</span></td>
+<td>Mining the ore, <a href="machines/sonic_crusher.html">Sonic Crusher</a>, <a href="machines/crystal_chamber.html">Crystal Chamber</a>, Furnace, Blast Furnace, Crafting</td>
+</tr>
+<tr>
+<td><span class="chip" title="Gold Dust"><img src="img/sonic_engineering__gold_dust.png" width="32" height="32" alt="">Gold Dust</span></td>
+<td><a href="machines/sonic_crusher.html">Sonic Crusher</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Gold Plate"><img src="img/sonic_engineering__gold_plate.png" width="32" height="32" alt="">Gold Plate</span></td>
+<td><a href="machines/sonic_press.html">Sonic Press</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Harmonic Steel Ingot"><img src="img/sonic_engineering__harmonic_steel_ingot.png" width="32" height="32" alt="">Harmonic Steel Ingot</span></td>
+<td><a href="machines/sonic_alloyer.html">Sonic Alloyer</a>, Crafting</td>
+</tr>
+<tr>
+<td><span class="chip" title="Harmonic Steel Plate"><img src="img/sonic_engineering__harmonic_steel_plate.png" width="32" height="32" alt="">Harmonic Steel Plate</span></td>
+<td><a href="machines/sonic_press.html">Sonic Press</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Iron Dust"><img src="img/sonic_engineering__iron_dust.png" width="32" height="32" alt="">Iron Dust</span></td>
+<td><a href="machines/sonic_crusher.html">Sonic Crusher</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Iron Plate"><img src="img/sonic_engineering__iron_plate.png" width="32" height="32" alt="">Iron Plate</span></td>
+<td><a href="machines/sonic_press.html">Sonic Press</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Nebulite Dust"><img src="img/sonic_engineering__nebulite_dust.png" width="32" height="32" alt="">Nebulite Dust</span></td>
+<td><a href="machines/sonic_crusher.html">Sonic Crusher</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Nebulite Gem"><img src="img/sonic_engineering__nebulite_gem.png" width="32" height="32" alt="">Nebulite Gem</span></td>
+<td>Mining the ore, <a href="machines/sonic_crusher.html">Sonic Crusher</a>, <a href="machines/crystal_chamber.html">Crystal Chamber</a>, Crafting, Furnace, Blast Furnace</td>
+</tr>
+<tr>
+<td><span class="chip" title="Resonance Chestplate"><img src="img/sonic_engineering__resonance_chestplate.png" width="32" height="32" alt="">Resonance Chestplate</span></td>
+<td>Crafting</td>
+</tr>
+<tr>
+<td><span class="chip" title="Resonant Dust"><img src="img/sonic_engineering__resonant_dust.png" width="32" height="32" alt="">Resonant Dust</span></td>
+<td><a href="machines/sonic_centrifuge.html">Sonic Centrifuge</a>, <a href="machines/sonic_crusher.html">Sonic Crusher</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Resonant Plate"><img src="img/sonic_engineering__resonant_plate.png" width="32" height="32" alt="">Resonant Plate</span></td>
+<td><a href="machines/sonic_press.html">Sonic Press</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Resonite Dust"><img src="img/sonic_engineering__resonite_dust.png" width="32" height="32" alt="">Resonite Dust</span></td>
+<td><a href="machines/sonic_crusher.html">Sonic Crusher</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Resonite Gear"><img src="img/sonic_engineering__resonite_gear.png" width="32" height="32" alt="">Resonite Gear</span></td>
+<td><a href="machines/sonic_press.html">Sonic Press</a>, Crafting</td>
+</tr>
+<tr>
+<td><span class="chip" title="Resonite Ingot"><img src="img/sonic_engineering__resonite_ingot.png" width="32" height="32" alt="">Resonite Ingot</span></td>
+<td><a href="machines/sonic_compressor.html">Sonic Compressor</a>, Blast Furnace, Furnace, Crafting</td>
+</tr>
+<tr>
+<td><span class="chip" title="Resonite Nugget"><img src="img/sonic_engineering__resonite_nugget.png" width="32" height="32" alt="">Resonite Nugget</span></td>
+<td><a href="machines/sonic_crusher.html">Sonic Crusher</a>, Crafting</td>
+</tr>
+<tr>
+<td><span class="chip" title="Resonite Plate"><img src="img/sonic_engineering__resonite_plate.png" width="32" height="32" alt="">Resonite Plate</span></td>
+<td><a href="machines/sonic_press.html">Sonic Press</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Sawdust"><img src="img/sonic_engineering__sawdust.png" width="32" height="32" alt="">Sawdust</span></td>
+<td><a href="machines/sonic_sawmill.html">Sonic Sawmill</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Scorchite Dust"><img src="img/sonic_engineering__scorchite_dust.png" width="32" height="32" alt="">Scorchite Dust</span></td>
+<td><a href="machines/sonic_crusher.html">Sonic Crusher</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Scorchite Ingot"><img src="img/sonic_engineering__scorchite_ingot.png" width="32" height="32" alt="">Scorchite Ingot</span></td>
+<td>Furnace, Blast Furnace, Crafting</td>
+</tr>
+<tr>
+<td><span class="chip" title="Scorchite Plate"><img src="img/sonic_engineering__scorchite_plate.png" width="32" height="32" alt="">Scorchite Plate</span></td>
+<td><a href="machines/sonic_press.html">Sonic Press</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Stellarite Ingot"><img src="img/sonic_engineering__stellarite_ingot.png" width="32" height="32" alt="">Stellarite Ingot</span></td>
+<td><a href="machines/sonic_alloyer.html">Sonic Alloyer</a>, <a href="fusion.html">Resonance Fusion</a>, Crafting</td>
+</tr>
+<tr>
+<td><span class="chip" title="Stellarite Plate"><img src="img/sonic_engineering__stellarite_plate.png" width="32" height="32" alt="">Stellarite Plate</span></td>
+<td><a href="machines/sonic_press.html">Sonic Press</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Stellarite Shard"><img src="img/sonic_engineering__stellarite_shard.png" width="32" height="32" alt="">Stellarite Shard</span></td>
+<td>Mining the ore, <a href="machines/sonic_crusher.html">Sonic Crusher</a>, Furnace, Blast Furnace</td>
+</tr>
+<tr>
+<td><span class="chip" title="Viridium Dust"><img src="img/sonic_engineering__viridium_dust.png" width="32" height="32" alt="">Viridium Dust</span></td>
+<td><a href="machines/sonic_crusher.html">Sonic Crusher</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Viridium Ingot"><img src="img/sonic_engineering__viridium_ingot.png" width="32" height="32" alt="">Viridium Ingot</span></td>
+<td>Crafting, Blast Furnace, Furnace</td>
+</tr>
+<tr>
+<td><span class="chip" title="Viridium Plate"><img src="img/sonic_engineering__viridium_plate.png" width="32" height="32" alt="">Viridium Plate</span></td>
+<td><a href="machines/sonic_press.html">Sonic Press</a></td>
+</tr>
+<tr>
+<td><span class="chip" title="Voltite Crystal"><img src="img/sonic_engineering__voltite_crystal.png" width="32" height="32" alt="">Voltite Crystal</span></td>
+<td>Mining the ore, <a href="machines/sonic_crusher.html">Sonic Crusher</a>, <a href="machines/crystal_chamber.html">Crystal Chamber</a>, Crafting, Blast Furnace, Furnace</td>
+</tr>
+<tr>
+<td><span class="chip" title="Voltite Dust"><img src="img/sonic_engineering__voltite_dust.png" width="32" height="32" alt="">Voltite Dust</span></td>
+<td><a href="machines/sonic_crusher.html">Sonic Crusher</a></td>
+</tr>
+</tbody>
+</table>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": ".", "features": ["navigation.sections", "navigation.top", "search.highlight", "content.code.copy"], "search": "assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,1742 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Sound is energy. The official wiki of the Sonic Engineering mod.">
+      
+      
+      
+      
+        <link rel="prev" href="../getting-started.html">
+      
+      
+        <link rel="next" href="network.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Sound & Power - Sonic Engineering Wiki</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="cyan" data-md-color-accent="light-blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#sound-power" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../index.html" title="Sonic Engineering Wiki" class="md-header__button md-logo" aria-label="Sonic Engineering Wiki" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Sonic Engineering Wiki
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Sound & Power
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="cyan" data-md-color-accent="light-blue"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="Sonic Engineering Wiki" class="md-nav__button md-logo" aria-label="Sonic Engineering Wiki" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Sonic Engineering Wiki
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../getting-started.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Power
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Power
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sound & Power
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="sound.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sound & Power
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#how-resonance-works" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How Resonance works
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sound-sources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sound sources
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Sound sources">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#wind-chime" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wind Chime
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#resonant-crystal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resonant Crystal
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#war-drum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        War Drum
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bronze-gong" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bronze Gong
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#alarm-siren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Alarm Siren
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vibration-turbine" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vibration Turbine
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seismic-thumper" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Seismic Thumper
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#void-resonator" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Void Resonator
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#storm-speaker" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Storm Speaker
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#resonance-obelisk" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resonance Obelisk
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stellar-choir" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Stellar Choir
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="network.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Collectors, Storage & Cables
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="generators.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Generators
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Machines
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Machines
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../machines/index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../machines/sonic_crusher.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Crusher
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../machines/sonic_press.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Press
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../machines/sonic_smelter.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Smelter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../machines/sonic_sawmill.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Sawmill
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../machines/sonic_compressor.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Compressor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../machines/sonic_centrifuge.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Centrifuge
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../machines/sonic_alloyer.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Alloyer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../machines/crystal_chamber.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Crystal Chamber
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../machines/utility.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Utility Machines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../infuser.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resonant Infuser
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fusion.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resonance Fusion
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ores.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ores & Materials
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gear
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Gear
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../gear/tools.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tools
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../gear/armor.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Armor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../gear/jetpack.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jetpack
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../gear/gadgets.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cells, Magnet, Wrench & Scanner
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../logistics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipes, Upgrades & Sides
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sound-control.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Silence & Scanning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../kubejs.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    KubeJS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../faq.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FAQ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#how-resonance-works" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        How Resonance works
+      
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#sound-sources" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Sound sources
+      
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Sound sources">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#wind-chime" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Wind Chime
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#resonant-crystal" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resonant Crystal
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#war-drum" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        War Drum
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#bronze-gong" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Bronze Gong
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#alarm-siren" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Alarm Siren
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#vibration-turbine" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Vibration Turbine
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#seismic-thumper" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Seismic Thumper
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#void-resonator" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Void Resonator
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#storm-speaker" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Storm Speaker
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#resonance-obelisk" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Resonance Obelisk
+      
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#stellar-choir" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Stellar Choir
+      
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="sound-power">Sound &amp; Power<a class="headerlink" href="#sound-power" title="Permanent link">&para;</a></h1>
+<p>Every sound in the world is energy. Steps, fights, mobs, explosions, note blocks and music: a Resonance Collector hears them all within 16 blocks and turns them into Resonance (FE). Louder and closer sounds give more.</p>
+<h2 id="how-resonance-works">How Resonance works<a class="headerlink" href="#how-resonance-works" title="Permanent link">&para;</a></h2>
+<ul>
+<li>A <strong>Resonance Collector</strong> hears every sound within <strong>16 blocks</strong> and turns it into FE. A <strong>Grand Resonance Collector</strong> hears 24 blocks.</li>
+<li><strong>Louder and closer</strong> sounds give more. Every sound has a <em>sound power</em>; the sources below have fixed values.</li>
+<li>A <strong>Sonic Amplifier</strong> doubles the Resonance of every Collector within 8 blocks.</li>
+<li>Collectors fill machines first, then batteries, Vaults and Towers.</li>
+<li>Sound power: Wind Chime 3, Resonant Crystal 6 (both play by themselves), War Drum 10 and Bronze Gong 25 (strike them or pulse redstone), Alarm Siren 40 (while powered). Sneak + right-click hides a source; it keeps making Resonance. Careful: loud sources you can hear (10 and up) draw nearby monsters toward them. Muted or dampened ones do not.</li>
+</ul>
+<h2 id="sound-sources">Sound sources<a class="headerlink" href="#sound-sources" title="Permanent link">&para;</a></h2>
+<table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Sound power</th>
+<th>How often</th>
+<th>How it plays</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="chip" title="Wind Chime"><img src="../img/sonic_engineering__wind_chime.png" width="32" height="32" alt="">Wind Chime</span></td>
+<td>3</td>
+<td>every 3 s</td>
+<td>Plays by itself</td>
+</tr>
+<tr>
+<td><span class="chip" title="Resonant Crystal"><img src="../img/sonic_engineering__resonant_crystal.png" width="32" height="32" alt="">Resonant Crystal</span></td>
+<td>6</td>
+<td>every 4 s</td>
+<td>Plays by itself</td>
+</tr>
+<tr>
+<td><span class="chip" title="War Drum"><img src="../img/sonic_engineering__war_drum.png" width="32" height="32" alt="">War Drum</span></td>
+<td>10</td>
+<td>per hit</td>
+<td>Hit it or pulse redstone</td>
+</tr>
+<tr>
+<td><span class="chip" title="Bronze Gong"><img src="../img/sonic_engineering__bronze_gong.png" width="32" height="32" alt="">Bronze Gong</span></td>
+<td>25</td>
+<td>per hit</td>
+<td>Hit it or pulse redstone</td>
+</tr>
+<tr>
+<td><span class="chip" title="Alarm Siren"><img src="../img/sonic_engineering__alarm_siren.png" width="32" height="32" alt="">Alarm Siren</span></td>
+<td>40</td>
+<td>every 1 s</td>
+<td>While it gets redstone</td>
+</tr>
+<tr>
+<td><span class="chip" title="Vibration Turbine"><img src="../img/sonic_engineering__vibration_turbine.png" width="32" height="32" alt="">Vibration Turbine</span></td>
+<td>45</td>
+<td>every 1 s</td>
+<td>By itself, silent to the ear</td>
+</tr>
+<tr>
+<td><span class="chip" title="Seismic Thumper"><img src="../img/sonic_engineering__seismic_thumper.png" width="32" height="32" alt="">Seismic Thumper</span></td>
+<td>80</td>
+<td>every 2 s</td>
+<td>By itself, silent to the ear</td>
+</tr>
+<tr>
+<td><span class="chip" title="Void Resonator"><img src="../img/sonic_engineering__void_resonator.png" width="32" height="32" alt="">Void Resonator</span></td>
+<td>220</td>
+<td>every 2 s</td>
+<td>By itself, silent to the ear</td>
+</tr>
+<tr>
+<td><span class="chip" title="Storm Speaker"><img src="../img/sonic_engineering__storm_speaker.png" width="32" height="32" alt="">Storm Speaker</span></td>
+<td>450</td>
+<td>every 0.5 s</td>
+<td>By itself, silent to the ear</td>
+</tr>
+<tr>
+<td><span class="chip" title="Resonance Obelisk"><img src="../img/sonic_engineering__resonance_obelisk.png" width="32" height="32" alt="">Resonance Obelisk</span></td>
+<td>1,000</td>
+<td>every 0.3 s</td>
+<td>By itself, silent to the ear</td>
+</tr>
+<tr>
+<td><span class="chip" title="Stellar Choir"><img src="../img/sonic_engineering__stellar_choir.png" width="32" height="32" alt="">Stellar Choir</span></td>
+<td>2,500</td>
+<td>every 0.15 s</td>
+<td>By itself, silent to the ear</td>
+</tr>
+</tbody>
+</table>
+<p>Sneak + right-click a source to hide its sound. It keeps making Resonance.</p>
+<div class="admonition warning">
+<p class="admonition-title">Loud sources attract monsters</p>
+<p>Audible sources with sound power 10 or more draw nearby monsters toward them. Muted or dampened sources do not.</p>
+</div>
+<h3 id="wind-chime">Wind Chime<a class="headerlink" href="#wind-chime" title="Permanent link">&para;</a></h3>
+<p><img class="hero" src="../img/sonic_engineering__wind_chime.png" width="64" height="64" align="left" alt="">Rings by itself all the time.</p>
+<p><strong>Sound power:</strong> 3 every 3 s</p>
+<p><strong>Recipe</strong></p>
+<table class="craft"><tr><td><img src="../img/minecraft__iron_nugget.png" width="32" height="32" title="Any Iron Nugget" alt=""></td><td><img src="../img/minecraft__iron_chain.png" width="32" height="32" title="Iron Chain" alt=""></td><td><img src="../img/minecraft__iron_nugget.png" width="32" height="32" title="Any Iron Nugget" alt=""></td><td></td><td></td></tr><tr><td><img src="../img/minecraft__amethyst_shard.png" width="32" height="32" title="Amethyst Shard" alt=""></td><td></td><td><img src="../img/minecraft__amethyst_shard.png" width="32" height="32" title="Amethyst Shard" alt=""></td><td class="arrow">→</td><td class="res"><img src="../img/sonic_engineering__wind_chime.png" width="48" height="48" alt=""></td></tr><tr><td><img src="../img/minecraft__amethyst_shard.png" width="32" height="32" title="Amethyst Shard" alt=""></td><td></td><td><img src="../img/minecraft__amethyst_shard.png" width="32" height="32" title="Amethyst Shard" alt=""></td><td></td><td></td></tr></table>
+<p class="legend"><span class="chip" title="Any Iron Nugget"><img src="../img/minecraft__iron_nugget.png" width="20" height="20" alt="">Any Iron Nugget</span> <span class="chip" title="Amethyst Shard"><img src="../img/minecraft__amethyst_shard.png" width="20" height="20" alt="">Amethyst Shard</span> <span class="chip" title="Iron Chain"><img src="../img/minecraft__iron_chain.png" width="20" height="20" alt="">Iron Chain</span></p>
+
+<h3 id="resonant-crystal">Resonant Crystal<a class="headerlink" href="#resonant-crystal" title="Permanent link">&para;</a></h3>
+<p><img class="hero" src="../img/sonic_engineering__resonant_crystal.png" width="64" height="64" align="left" alt="">Hums by itself all the time.</p>
+<p><strong>Sound power:</strong> 6 every 4 s</p>
+<p><strong>Recipe</strong></p>
+<table class="craft"><tr><td></td><td><img src="../img/minecraft__amethyst_shard.png" width="32" height="32" title="Amethyst Shard" alt=""></td><td></td><td></td><td></td></tr><tr><td><img src="../img/minecraft__amethyst_shard.png" width="32" height="32" title="Amethyst Shard" alt=""></td><td><img src="../img/minecraft__amethyst_block.png" width="32" height="32" title="Block of Amethyst" alt=""></td><td><img src="../img/minecraft__amethyst_shard.png" width="32" height="32" title="Amethyst Shard" alt=""></td><td class="arrow">→</td><td class="res"><img src="../img/sonic_engineering__resonant_crystal.png" width="48" height="48" alt=""></td></tr><tr><td><img src="../img/sonic_engineering__resonant_plate.png" width="32" height="32" title="Any Resonant Alloy Plate" alt=""></td><td><img src="../img/sonic_engineering__sonic_circuit.png" width="32" height="32" title="Sonic Circuit" alt=""></td><td><img src="../img/sonic_engineering__resonant_plate.png" width="32" height="32" title="Any Resonant Alloy Plate" alt=""></td><td></td><td></td></tr></table>
+<p class="legend"><span class="chip" title="Any Resonant Alloy Plate"><img src="../img/sonic_engineering__resonant_plate.png" width="20" height="20" alt="">Any Resonant Alloy Plate</span> <span class="chip" title="Block of Amethyst"><img src="../img/minecraft__amethyst_block.png" width="20" height="20" alt="">Block of Amethyst</span> <span class="chip" title="Amethyst Shard"><img src="../img/minecraft__amethyst_shard.png" width="20" height="20" alt="">Amethyst Shard</span> <span class="chip" title="Sonic Circuit"><img src="../img/sonic_engineering__sonic_circuit.png" width="20" height="20" alt="">Sonic Circuit</span></p>
+
+<h3 id="war-drum">War Drum<a class="headerlink" href="#war-drum" title="Permanent link">&para;</a></h3>
+<p><img class="hero" src="../img/sonic_engineering__war_drum.png" width="64" height="64" align="left" alt="">Strike it or pulse redstone for a beat.</p>
+<p><strong>Sound power:</strong> 10 per hit</p>
+<p><strong>Recipe</strong></p>
+<table class="craft"><tr><td><img src="../img/minecraft__leather.png" width="32" height="32" title="Leather" alt=""></td><td><img src="../img/minecraft__leather.png" width="32" height="32" title="Leather" alt=""></td><td><img src="../img/minecraft__leather.png" width="32" height="32" title="Leather" alt=""></td><td></td><td></td></tr><tr><td><img src="../img/sonic_engineering__resonant_plate.png" width="32" height="32" title="Any Resonant Alloy Plate" alt=""></td><td><img src="../img/minecraft__note_block.png" width="32" height="32" title="Note Block" alt=""></td><td><img src="../img/sonic_engineering__resonant_plate.png" width="32" height="32" title="Any Resonant Alloy Plate" alt=""></td><td class="arrow">→</td><td class="res"><img src="../img/sonic_engineering__war_drum.png" width="48" height="48" alt=""></td></tr><tr><td><img src="../img/minecraft__oak_planks.png" width="32" height="32" title="Any Planks" alt=""></td><td><img src="../img/minecraft__oak_planks.png" width="32" height="32" title="Any Planks" alt=""></td><td><img src="../img/minecraft__oak_planks.png" width="32" height="32" title="Any Planks" alt=""></td><td></td><td></td></tr></table>
+<p class="legend"><span class="chip" title="Any Resonant Alloy Plate"><img src="../img/sonic_engineering__resonant_plate.png" width="20" height="20" alt="">Any Resonant Alloy Plate</span> <span class="chip" title="Any Planks"><img src="../img/minecraft__oak_planks.png" width="20" height="20" alt="">Any Planks</span> <span class="chip" title="Leather"><img src="../img/minecraft__leather.png" width="20" height="20" alt="">Leather</span> <span class="chip" title="Note Block"><img src="../img/minecraft__note_block.png" width="20" height="20" alt="">Note Block</span></p>
+
+<h3 id="bronze-gong">Bronze Gong<a class="headerlink" href="#bronze-gong" title="Permanent link">&para;</a></h3>
+<p><img class="hero" src="../img/sonic_engineering__bronze_gong.png" width="64" height="64" align="left" alt="">Strike it or pulse redstone for a loud boom.</p>
+<p><strong>Sound power:</strong> 25 per hit</p>
+<p><strong>Recipe</strong></p>
+<table class="craft"><tr><td><img src="../img/minecraft__stick.png" width="32" height="32" title="Stick" alt=""></td><td><img src="../img/minecraft__stick.png" width="32" height="32" title="Stick" alt=""></td><td><img src="../img/minecraft__stick.png" width="32" height="32" title="Stick" alt=""></td><td></td><td></td></tr><tr><td><img src="../img/sonic_engineering__resonant_plate.png" width="32" height="32" title="Any Resonant Alloy Plate" alt=""></td><td><img src="../img/minecraft__copper_block.png" width="32" height="32" title="Block of Copper" alt=""></td><td><img src="../img/sonic_engineering__resonant_plate.png" width="32" height="32" title="Any Resonant Alloy Plate" alt=""></td><td class="arrow">→</td><td class="res"><img src="../img/sonic_engineering__bronze_gong.png" width="48" height="48" alt=""></td></tr><tr><td><img src="../img/minecraft__stick.png" width="32" height="32" title="Stick" alt=""></td><td></td><td><img src="../img/minecraft__stick.png" width="32" height="32" title="Stick" alt=""></td><td></td><td></td></tr></table>
+<p class="legend"><span class="chip" title="Any Resonant Alloy Plate"><img src="../img/sonic_engineering__resonant_plate.png" width="20" height="20" alt="">Any Resonant Alloy Plate</span> <span class="chip" title="Block of Copper"><img src="../img/minecraft__copper_block.png" width="20" height="20" alt="">Block of Copper</span> <span class="chip" title="Stick"><img src="../img/minecraft__stick.png" width="20" height="20" alt="">Stick</span></p>
+
+<h3 id="alarm-siren">Alarm Siren<a class="headerlink" href="#alarm-siren" title="Permanent link">&para;</a></h3>
+<p><img class="hero" src="../img/sonic_engineering__alarm_siren.png" width="64" height="64" align="left" alt="">Wails while it gets a redstone signal.</p>
+<p><strong>Sound power:</strong> 40 every 1 s</p>
+<p><strong>Recipe</strong></p>
+<table class="craft"><tr><td><img src="../img/sonic_engineering__resonant_plate.png" width="32" height="32" title="Any Resonant Alloy Plate" alt=""></td><td><img src="../img/minecraft__redstone_lamp.png" width="32" height="32" title="Redstone Lamp" alt=""></td><td><img src="../img/sonic_engineering__resonant_plate.png" width="32" height="32" title="Any Resonant Alloy Plate" alt=""></td><td></td><td></td></tr><tr><td><img src="../img/sonic_engineering__sonic_circuit.png" width="32" height="32" title="Sonic Circuit" alt=""></td><td><img src="../img/minecraft__note_block.png" width="32" height="32" title="Note Block" alt=""></td><td><img src="../img/sonic_engineering__sonic_circuit.png" width="32" height="32" title="Sonic Circuit" alt=""></td><td class="arrow">→</td><td class="res"><img src="../img/sonic_engineering__alarm_siren.png" width="48" height="48" alt=""></td></tr><tr><td><img src="../img/sonic_engineering__resonant_plate.png" width="32" height="32" title="Any Resonant Alloy Plate" alt=""></td><td><img src="../img/sonic_engineering__resonant_plate.png" width="32" height="32" title="Any Resonant Alloy Plate" alt=""></td><td><img src="../img/sonic_engineering__resonant_plate.png" width="32" height="32" title="Any Resonant Alloy Plate" alt=""></td><td></td><td></td></tr></table>
+<p class="legend"><span class="chip" title="Any Resonant Alloy Plate"><img src="../img/sonic_engineering__resonant_plate.png" width="20" height="20" alt="">Any Resonant Alloy Plate</span> <span class="chip" title="Note Block"><img src="../img/minecraft__note_block.png" width="20" height="20" alt="">Note Block</span> <span class="chip" title="Redstone Lamp"><img src="../img/minecraft__redstone_lamp.png" width="20" height="20" alt="">Redstone Lamp</span> <span class="chip" title="Sonic Circuit"><img src="../img/sonic_engineering__sonic_circuit.png" width="20" height="20" alt="">Sonic Circuit</span></p>
+
+<h3 id="vibration-turbine">Vibration Turbine<a class="headerlink" href="#vibration-turbine" title="Permanent link">&para;</a></h3>
+<p><img class="hero" src="../img/sonic_engineering__vibration_turbine.png" width="64" height="64" align="left" alt="">A quiet spinning turbine.</p>
+<p><strong>Sound power:</strong> 45 every 1 s</p>
+<p>Spinning rotors that hum below hearing. Power 45 every second, silent.</p>
+<p><strong>Recipe</strong></p>
+<table class="craft"><tr><td><img src="../img/sonic_engineering__resonant_plate.png" width="32" height="32" title="Any Resonant Alloy Plate" alt=""></td><td><img src="../img/minecraft__iron_bars.png" width="32" height="32" title="Iron Bars" alt=""></td><td><img src="../img/sonic_engineering__resonant_plate.png" width="32" height="32" title="Any Resonant Alloy Plate" alt=""></td><td></td><td></td></tr><tr><td><img src="../img/sonic_engineering__sonic_circuit.png" width="32" height="32" title="Sonic Circuit" alt=""></td><td><img src="../img/sonic_engineering__machine_casing.png" width="32" height="32" title="Machine Casing" alt=""></td><td><img src="../img/sonic_engineering__sonic_circuit.png" width="32" height="32" title="Sonic Circuit" alt=""></td><td class="arrow">→</td><td class="res"><img src="../img/sonic_engineering__vibration_turbine.png" width="48" height="48" alt=""></td></tr><tr><td><img src="../img/sonic_engineering__resonant_plate.png" width="32" height="32" title="Any Resonant Alloy Plate" alt=""></td><td><img src="../img/minecraft__amethyst_block.png" width="32" height="32" title="Block of Amethyst" alt=""></td><td><img src="../img/sonic_engineering__resonant_plate.png" width="32" height="32" title="Any Resonant Alloy Plate" alt=""></td><td></td><td></td></tr></table>
+<p class="legend"><span class="chip" title="Any Resonant Alloy Plate"><img src="../img/sonic_engineering__resonant_plate.png" width="20" height="20" alt="">Any Resonant Alloy Plate</span> <span class="chip" title="Block of Amethyst"><img src="../img/minecraft__amethyst_block.png" width="20" height="20" alt="">Block of Amethyst</span> <span class="chip" title="Iron Bars"><img src="../img/minecraft__iron_bars.png" width="20" height="20" alt="">Iron Bars</span> <span class="chip" title="Machine Casing"><img src="../img/sonic_engineering__machine_casing.png" width="20" height="20" alt="">Machine Casing</span> <span class="chip" title="Sonic Circuit"><img src="../img/sonic_engineering__sonic_circuit.png" width="20" height="20" alt="">Sonic Circuit</span></p>
+
+<h3 id="seismic-thumper">Seismic Thumper<a class="headerlink" href="#seismic-thumper" title="Permanent link">&para;</a></h3>
+<p><img class="hero" src="../img/sonic_engineering__seismic_thumper.png" width="64" height="64" align="left" alt="">A quiet hammer: no music, strong power.</p>
+<p><strong>Sound power:</strong> 80 every 2 s</p>
+<p>A quiet hammer that pounds the ground: deep vibrations instead of music. Power 80 every 2 seconds, no redstone needed.</p>
+<p><strong>Recipe</strong></p>
+<table class="craft"><tr><td><img src="../img/sonic_engineering__resonant_plate.png" width="32" height="32" title="Any Resonant Alloy Plate" alt=""></td><td><img src="../img/sonic_engineering__sonic_circuit.png" width="32" height="32" title="Sonic Circuit" alt=""></td><td><img src="../img/sonic_engineering__resonant_plate.png" width="32" height="32" title="Any Resonant Alloy Plate" alt=""></td><td></td><td></td></tr><tr><td><img src="../img/minecraft__piston.png" width="32" height="32" title="Piston" alt=""></td><td><img src="../img/sonic_engineering__machine_casing.png" width="32" height="32" title="Machine Casing" alt=""></td><td><img src="../img/minecraft__piston.png" width="32" height="32" title="Piston" alt=""></td><td class="arrow">→</td><td class="res"><img src="../img/sonic_engineering__seismic_thumper.png" width="48" height="48" alt=""></td></tr><tr><td><img src="../img/minecraft__redstone_block.png" width="32" height="32" title="Any Redstone Block" alt=""></td><td><img src="../img/minecraft__anvil.png" width="32" height="32" title="Anvil" alt=""></td><td><img src="../img/minecraft__redstone_block.png" width="32" height="32" title="Any Redstone Block" alt=""></td><td></td><td></td></tr></table>
+<p class="legend"><span class="chip" title="Any Resonant Alloy Plate"><img src="../img/sonic_engineering__resonant_plate.png" width="20" height="20" alt="">Any Resonant Alloy Plate</span> <span class="chip" title="Any Redstone Block"><img src="../img/minecraft__redstone_block.png" width="20" height="20" alt="">Any Redstone Block</span> <span class="chip" title="Anvil"><img src="../img/minecraft__anvil.png" width="20" height="20" alt="">Anvil</span> <span class="chip" title="Piston"><img src="../img/minecraft__piston.png" width="20" height="20" alt="">Piston</span> <span class="chip" title="Machine Casing"><img src="../img/sonic_engineering__machine_casing.png" width="20" height="20" alt="">Machine Casing</span> <span class="chip" title="Sonic Circuit"><img src="../img/sonic_engineering__sonic_circuit.png" width="20" height="20" alt="">Sonic Circuit</span></p>
+
+<h3 id="void-resonator">Void Resonator<a class="headerlink" href="#void-resonator" title="Permanent link">&para;</a></h3>
+<p><img class="hero" src="../img/sonic_engineering__void_resonator.png" width="64" height="64" align="left" alt="">Endgame silent sound source.</p>
+<p><strong>Sound power:</strong> 220 every 2 s</p>
+<p>Endgame source: a floating core that vibrates the void itself. Power 220 every 2 seconds, completely silent.</p>
+<p><strong>Recipe</strong></p>
+<table class="craft"><tr><td><img src="../img/minecraft__ender_pearl.png" width="32" height="32" title="Ender Pearl" alt=""></td><td><img src="../img/minecraft__amethyst_block.png" width="32" height="32" title="Block of Amethyst" alt=""></td><td><img src="../img/minecraft__ender_pearl.png" width="32" height="32" title="Ender Pearl" alt=""></td><td></td><td></td></tr><tr><td><img src="../img/sonic_engineering__sonic_circuit.png" width="32" height="32" title="Sonic Circuit" alt=""></td><td><img src="../img/sonic_engineering__machine_casing.png" width="32" height="32" title="Machine Casing" alt=""></td><td><img src="../img/sonic_engineering__sonic_circuit.png" width="32" height="32" title="Sonic Circuit" alt=""></td><td class="arrow">→</td><td class="res"><img src="../img/sonic_engineering__void_resonator.png" width="48" height="48" alt=""></td></tr><tr><td><img src="../img/minecraft__ender_pearl.png" width="32" height="32" title="Ender Pearl" alt=""></td><td><img src="../img/minecraft__redstone_block.png" width="32" height="32" title="Any Redstone Block" alt=""></td><td><img src="../img/minecraft__ender_pearl.png" width="32" height="32" title="Ender Pearl" alt=""></td><td></td><td></td></tr></table>
+<p class="legend"><span class="chip" title="Any Redstone Block"><img src="../img/minecraft__redstone_block.png" width="20" height="20" alt="">Any Redstone Block</span> <span class="chip" title="Block of Amethyst"><img src="../img/minecraft__amethyst_block.png" width="20" height="20" alt="">Block of Amethyst</span> <span class="chip" title="Ender Pearl"><img src="../img/minecraft__ender_pearl.png" width="20" height="20" alt="">Ender Pearl</span> <span class="chip" title="Machine Casing"><img src="../img/sonic_engineering__machine_casing.png" width="20" height="20" alt="">Machine Casing</span> <span class="chip" title="Sonic Circuit"><img src="../img/sonic_engineering__sonic_circuit.png" width="20" height="20" alt="">Sonic Circuit</span></p>
+
+<h3 id="storm-speaker">Storm Speaker<a class="headerlink" href="#storm-speaker" title="Permanent link">&para;</a></h3>
+<p><img class="hero" src="../img/sonic_engineering__storm_speaker.png" width="64" height="64" align="left" alt="">Sound source: power 450, twice a second.</p>
+<p><strong>Sound power:</strong> 450 every 0.5 s</p>
+<p>A thundering speaker cabinet: a deep beat twice a second, sound power 450.</p>
+<p><strong>Recipe</strong></p>
+<table class="craft"><tr><td><img src="../img/sonic_engineering__harmonic_steel_plate.png" width="32" height="32" title="Any Harmonic Steel Plate" alt=""></td><td><img src="../img/sonic_engineering__alarm_siren.png" width="32" height="32" title="Alarm Siren" alt=""></td><td><img src="../img/sonic_engineering__harmonic_steel_plate.png" width="32" height="32" title="Any Harmonic Steel Plate" alt=""></td><td></td><td></td></tr><tr><td><img src="../img/sonic_engineering__resonance_coil.png" width="32" height="32" title="Resonance Coil" alt=""></td><td><img src="../img/sonic_engineering__void_resonator.png" width="32" height="32" title="Void Resonator" alt=""></td><td><img src="../img/sonic_engineering__resonance_coil.png" width="32" height="32" title="Resonance Coil" alt=""></td><td class="arrow">→</td><td class="res"><img src="../img/sonic_engineering__storm_speaker.png" width="48" height="48" alt=""></td></tr><tr><td><img src="../img/sonic_engineering__harmonic_steel_plate.png" width="32" height="32" title="Any Harmonic Steel Plate" alt=""></td><td><img src="../img/sonic_engineering__radiant_auralite.png" width="32" height="32" title="Radiant Auralite" alt=""></td><td><img src="../img/sonic_engineering__harmonic_steel_plate.png" width="32" height="32" title="Any Harmonic Steel Plate" alt=""></td><td></td><td></td></tr></table>
+<p class="legend"><span class="chip" title="Any Harmonic Steel Plate"><img src="../img/sonic_engineering__harmonic_steel_plate.png" width="20" height="20" alt="">Any Harmonic Steel Plate</span> <span class="chip" title="Alarm Siren"><img src="../img/sonic_engineering__alarm_siren.png" width="20" height="20" alt="">Alarm Siren</span> <span class="chip" title="Radiant Auralite"><img src="../img/sonic_engineering__radiant_auralite.png" width="20" height="20" alt="">Radiant Auralite</span> <span class="chip" title="Resonance Coil"><img src="../img/sonic_engineering__resonance_coil.png" width="20" height="20" alt="">Resonance Coil</span> <span class="chip" title="Void Resonator"><img src="../img/sonic_engineering__void_resonator.png" width="20" height="20" alt="">Void Resonator</span></p>
+
+<h3 id="resonance-obelisk">Resonance Obelisk<a class="headerlink" href="#resonance-obelisk" title="Permanent link">&para;</a></h3>
+<p><img class="hero" src="../img/sonic_engineering__resonance_obelisk.png" width="64" height="64" align="left" alt="">Sound source: power 1,000, every 0.3 s. Silent.</p>
+<p><strong>Sound power:</strong> 1,000 every 0.3 s</p>
+<p>A humming obelisk: a pulse every 0.3 s, sound power 1,000. Silent to the ear.</p>
+<p><strong>Recipe</strong></p>
+<table class="craft"><tr><td><img src="../img/sonic_engineering__radiant_auralite.png" width="32" height="32" title="Radiant Auralite" alt=""></td><td><img src="../img/sonic_engineering__quantum_circuit.png" width="32" height="32" title="Quantum Circuit" alt=""></td><td><img src="../img/sonic_engineering__radiant_auralite.png" width="32" height="32" title="Radiant Auralite" alt=""></td><td></td><td></td></tr><tr><td><img src="../img/sonic_engineering__frostbound_crystal.png" width="32" height="32" title="Frostbound Crystal" alt=""></td><td><img src="../img/sonic_engineering__storm_speaker.png" width="32" height="32" title="Storm Speaker" alt=""></td><td><img src="../img/sonic_engineering__frostbound_crystal.png" width="32" height="32" title="Frostbound Crystal" alt=""></td><td class="arrow">→</td><td class="res"><img src="../img/sonic_engineering__resonance_obelisk.png" width="48" height="48" alt=""></td></tr><tr><td><img src="../img/sonic_engineering__harmonic_steel_plate.png" width="32" height="32" title="Any Harmonic Steel Plate" alt=""></td><td><img src="../img/sonic_engineering__harmonic_steel_block.png" width="32" height="32" title="Block of Harmonic Steel" alt=""></td><td><img src="../img/sonic_engineering__harmonic_steel_plate.png" width="32" height="32" title="Any Harmonic Steel Plate" alt=""></td><td></td><td></td></tr></table>
+<p class="legend"><span class="chip" title="Any Harmonic Steel Plate"><img src="../img/sonic_engineering__harmonic_steel_plate.png" width="20" height="20" alt="">Any Harmonic Steel Plate</span> <span class="chip" title="Frostbound Crystal"><img src="../img/sonic_engineering__frostbound_crystal.png" width="20" height="20" alt="">Frostbound Crystal</span> <span class="chip" title="Block of Harmonic Steel"><img src="../img/sonic_engineering__harmonic_steel_block.png" width="20" height="20" alt="">Block of Harmonic Steel</span> <span class="chip" title="Quantum Circuit"><img src="../img/sonic_engineering__quantum_circuit.png" width="20" height="20" alt="">Quantum Circuit</span> <span class="chip" title="Radiant Auralite"><img src="../img/sonic_engineering__radiant_auralite.png" width="20" height="20" alt="">Radiant Auralite</span> <span class="chip" title="Storm Speaker"><img src="../img/sonic_engineering__storm_speaker.png" width="20" height="20" alt="">Storm Speaker</span></p>
+
+<h3 id="stellar-choir">Stellar Choir<a class="headerlink" href="#stellar-choir" title="Permanent link">&para;</a></h3>
+<p><img class="hero" src="../img/sonic_engineering__stellar_choir.png" width="64" height="64" align="left" alt="">Loudest sound source: power 2,500, every 3 ticks.</p>
+<p><strong>Sound power:</strong> 2,500 every 0.15 s</p>
+<p>Three singing star crystals: a pulse every 3 ticks, sound power 2,500. The loudest source there is. Pair it with a Grand Resonance Collector.</p>
+<p><strong>Recipe</strong></p>
+<table class="craft"><tr><td><img src="../img/sonic_engineering__void_nebulite.png" width="32" height="32" title="Void Nebulite" alt=""></td><td><img src="../img/sonic_engineering__harmonic_singularity.png" width="32" height="32" title="Harmonic Singularity" alt=""></td><td><img src="../img/sonic_engineering__void_nebulite.png" width="32" height="32" title="Void Nebulite" alt=""></td><td></td><td></td></tr><tr><td><img src="../img/sonic_engineering__resonance_obelisk.png" width="32" height="32" title="Resonance Obelisk" alt=""></td><td><img src="../img/sonic_engineering__stellarite_block.png" width="32" height="32" title="Block of Stellarite" alt=""></td><td><img src="../img/sonic_engineering__resonance_obelisk.png" width="32" height="32" title="Resonance Obelisk" alt=""></td><td class="arrow">→</td><td class="res"><img src="../img/sonic_engineering__stellar_choir.png" width="48" height="48" alt=""></td></tr><tr><td><img src="../img/sonic_engineering__void_nebulite.png" width="32" height="32" title="Void Nebulite" alt=""></td><td><img src="../img/sonic_engineering__nebulite_block.png" width="32" height="32" title="Block of Nebulite" alt=""></td><td><img src="../img/sonic_engineering__void_nebulite.png" width="32" height="32" title="Void Nebulite" alt=""></td><td></td><td></td></tr></table>
+<p class="legend"><span class="chip" title="Harmonic Singularity"><img src="../img/sonic_engineering__harmonic_singularity.png" width="20" height="20" alt="">Harmonic Singularity</span> <span class="chip" title="Block of Nebulite"><img src="../img/sonic_engineering__nebulite_block.png" width="20" height="20" alt="">Block of Nebulite</span> <span class="chip" title="Resonance Obelisk"><img src="../img/sonic_engineering__resonance_obelisk.png" width="20" height="20" alt="">Resonance Obelisk</span> <span class="chip" title="Block of Stellarite"><img src="../img/sonic_engineering__stellarite_block.png" width="20" height="20" alt="">Block of Stellarite</span> <span class="chip" title="Void Nebulite"><img src="../img/sonic_engineering__void_nebulite.png" width="20" height="20" alt="">Void Nebulite</span></p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

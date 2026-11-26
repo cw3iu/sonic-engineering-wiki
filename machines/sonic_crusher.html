@@ -1,0 +1,1854 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Sound is energy. The official wiki of the Sonic Engineering mod.">
+      
+      
+      
+      
+        <link rel="prev" href="index.html">
+      
+      
+        <link rel="next" href="sonic_press.html">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Sonic Crusher - Sonic Engineering Wiki</title>
+      
+    
+    
+      <link rel="stylesheet" href="../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../stylesheets/extra.css">
+    
+    <script>__md_scope=new URL("..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="cyan" data-md-color-accent="light-blue">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#sonic-crusher" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../index.html" title="Sonic Engineering Wiki" class="md-header__button md-logo" aria-label="Sonic Engineering Wiki" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Sonic Engineering Wiki
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Sonic Crusher
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="cyan" data-md-color-accent="light-blue"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../index.html" title="Sonic Engineering Wiki" class="md-nav__button md-logo" aria-label="Sonic Engineering Wiki" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Sonic Engineering Wiki
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Home
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../getting-started.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Getting Started
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Power
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Power
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../power/sound.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sound & Power
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../power/network.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Collectors, Storage & Cables
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../power/generators.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Generators
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Machines
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Machines
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="index.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Overview
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+        <label class="md-nav__link md-nav__link--active" for="__toc">
+          
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Crusher
+  
+
+    
+  </span>
+  
+  
+
+          <span class="md-nav__icon md-icon"></span>
+        </label>
+      
+      <a href="sonic_crusher.html" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Crusher
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+        
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#using-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Using it
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="sonic_press.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Press
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="sonic_smelter.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Smelter
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="sonic_sawmill.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Sawmill
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="sonic_compressor.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Compressor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="sonic_centrifuge.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Centrifuge
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="sonic_alloyer.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Sonic Alloyer
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="crystal_chamber.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Crystal Chamber
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="utility.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Utility Machines
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../infuser.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resonant Infuser
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../fusion.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Resonance Fusion
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ores.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ores & Materials
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Gear
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Gear
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../gear/tools.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Tools
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../gear/armor.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Armor
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../gear/jetpack.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Jetpack
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../gear/gadgets.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Cells, Magnet, Wrench & Scanner
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../logistics.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Pipes, Upgrades & Sides
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../sound-control.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Silence & Scanning
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../kubejs.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    KubeJS
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../faq.html" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    FAQ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+    
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#using-it" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Using it
+      
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<h1 id="sonic-crusher">Sonic Crusher<a class="headerlink" href="#sonic-crusher" title="Permanent link">&para;</a></h1>
+<p><img class="hero" src="../../img/sonic_engineering__sonic_crusher.png" width="64" height="64" align="left" alt="">Crushes ores, stone and more into dusts and extras.</p>
+<p><strong>Uses:</strong> 40 FE/t · <strong>Stores:</strong> 20,000 FE</p>
+<p>Doubles ores into dust. Put items in the left slot(s); results appear on the right. Hoppers and pipes can insert into any side and pull the results out. See every recipe in JEI. Uses 40 FE/t.</p>
+<p><strong>All recipes (108)</strong></p>
+<table>
+<thead>
+<tr>
+<th>Input</th>
+<th>Output</th>
+<th>Time</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="chip" title="Block of Amethyst"><img src="../../img/minecraft__amethyst_block.png" width="32" height="32" alt="">Block of Amethyst</span></td>
+<td><span class="chip" title="Amethyst Shard"><img src="../../img/minecraft__amethyst_shard.png" width="32" height="32" alt="">Amethyst Shard ×4</span></td>
+<td>3 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Auralite Gem"><img src="../../img/sonic_engineering__auralite_gem.png" width="32" height="32" alt="">Any Auralite Gem</span></td>
+<td><span class="chip" title="Auralite Dust"><img src="../../img/sonic_engineering__auralite_dust.png" width="32" height="32" alt="">Auralite Dust ×2</span></td>
+<td>5 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Auralite Ore"><img src="../../img/sonic_engineering__auralite_ore.png" width="32" height="32" alt="">Any Auralite Ore</span></td>
+<td><span class="chip" title="Auralite Gem"><img src="../../img/sonic_engineering__auralite_gem.png" width="32" height="32" alt="">Auralite Gem ×2</span> <span class="chip" title="Auralite Dust"><img src="../../img/sonic_engineering__auralite_dust.png" width="32" height="32" alt="">Auralite Dust</span> <small>(50%)</small></td>
+<td>8 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Blaze Rod"><img src="../../img/minecraft__blaze_rod.png" width="32" height="32" alt="">Any Blaze Rod</span></td>
+<td><span class="chip" title="Blaze Powder"><img src="../../img/minecraft__blaze_powder.png" width="32" height="32" alt="">Blaze Powder ×4</span></td>
+<td>3 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Blazonite Ore"><img src="../../img/sonic_engineering__blazonite_ore.png" width="32" height="32" alt="">Any Blazonite Ore</span></td>
+<td><span class="chip" title="Blazonite Shard"><img src="../../img/sonic_engineering__blazonite_shard.png" width="32" height="32" alt="">Blazonite Shard ×4</span> <span class="chip" title="Blazonite Dust"><img src="../../img/sonic_engineering__blazonite_dust.png" width="32" height="32" alt="">Blazonite Dust</span> <small>(40%)</small></td>
+<td>7 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Blazonite Gem"><img src="../../img/sonic_engineering__blazonite_shard.png" width="32" height="32" alt="">Any Blazonite Gem</span></td>
+<td><span class="chip" title="Blazonite Dust"><img src="../../img/sonic_engineering__blazonite_dust.png" width="32" height="32" alt="">Blazonite Dust ×2</span></td>
+<td>4 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Bones"><img src="../../img/minecraft__bone.png" width="32" height="32" alt="">Any Bones</span></td>
+<td><span class="chip" title="Bone Meal"><img src="../../img/minecraft__bone_meal.png" width="32" height="32" alt="">Bone Meal ×6</span></td>
+<td>3 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Coal Ore"><img src="../../img/minecraft__coal_ore.png" width="32" height="32" alt="">Any Coal Ore</span></td>
+<td><span class="chip" title="Coal"><img src="../../img/minecraft__coal.png" width="32" height="32" alt="">Coal ×3</span></td>
+<td>7 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Cobaltine Ingot"><img src="../../img/sonic_engineering__cobaltine_ingot.png" width="32" height="32" alt="">Any Cobaltine Ingot</span></td>
+<td><span class="chip" title="Cobaltine Dust"><img src="../../img/sonic_engineering__cobaltine_dust.png" width="32" height="32" alt="">Cobaltine Dust</span></td>
+<td>4 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Cobaltine Ore"><img src="../../img/sonic_engineering__cobaltine_ore.png" width="32" height="32" alt="">Any Cobaltine Ore</span></td>
+<td><span class="chip" title="Raw Cobaltine"><img src="../../img/sonic_engineering__raw_cobaltine.png" width="32" height="32" alt="">Raw Cobaltine ×2</span> <span class="chip" title="Cobaltine Dust"><img src="../../img/sonic_engineering__cobaltine_dust.png" width="32" height="32" alt="">Cobaltine Dust</span> <small>(30%)</small></td>
+<td>7 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Cobblestones"><img src="../../img/minecraft__cobblestone.png" width="32" height="32" alt="">Any Cobblestones</span></td>
+<td><span class="chip" title="Gravel"><img src="../../img/minecraft__gravel.png" width="32" height="32" alt="">Gravel</span></td>
+<td>3 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Copper Ingot"><img src="../../img/minecraft__copper_ingot.png" width="32" height="32" alt="">Any Copper Ingot</span></td>
+<td><span class="chip" title="Copper Dust"><img src="../../img/sonic_engineering__copper_dust.png" width="32" height="32" alt="">Copper Dust</span></td>
+<td>4 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Copper Ore"><img src="../../img/minecraft__copper_ore.png" width="32" height="32" alt="">Any Copper Ore</span></td>
+<td><span class="chip" title="Copper Dust"><img src="../../img/sonic_engineering__copper_dust.png" width="32" height="32" alt="">Copper Dust ×2</span> <span class="chip" title="Cobblestone"><img src="../../img/minecraft__cobblestone.png" width="32" height="32" alt="">Cobblestone</span> <small>(15%)</small></td>
+<td>7 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Diamond Ore"><img src="../../img/minecraft__diamond_ore.png" width="32" height="32" alt="">Any Diamond Ore</span></td>
+<td><span class="chip" title="Diamond"><img src="../../img/minecraft__diamond.png" width="32" height="32" alt="">Diamond ×2</span></td>
+<td>7 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Emerald Ore"><img src="../../img/minecraft__emerald_ore.png" width="32" height="32" alt="">Any Emerald Ore</span></td>
+<td><span class="chip" title="Emerald"><img src="../../img/minecraft__emerald.png" width="32" height="32" alt="">Emerald ×2</span></td>
+<td>7 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Block of Amethyst"><img src="../../img/minecraft__amethyst_block.png" width="32" height="32" alt="">Block of Amethyst</span></td>
+<td><span class="chip" title="Amethyst Shard"><img src="../../img/minecraft__amethyst_shard.png" width="32" height="32" alt="">Amethyst Shard ×4</span></td>
+<td>4 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Blaze Rod"><img src="../../img/minecraft__blaze_rod.png" width="32" height="32" alt="">Blaze Rod</span></td>
+<td><span class="chip" title="Blaze Powder"><img src="../../img/minecraft__blaze_powder.png" width="32" height="32" alt="">Blaze Powder ×4</span></td>
+<td>4 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Bone"><img src="../../img/minecraft__bone.png" width="32" height="32" alt="">Bone</span></td>
+<td><span class="chip" title="Bone Meal"><img src="../../img/minecraft__bone_meal.png" width="32" height="32" alt="">Bone Meal ×5</span></td>
+<td>3 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Cobblestone"><img src="../../img/minecraft__cobblestone.png" width="32" height="32" alt="">Cobblestone</span></td>
+<td><span class="chip" title="Gravel"><img src="../../img/minecraft__gravel.png" width="32" height="32" alt="">Gravel</span></td>
+<td>3 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Glowstone"><img src="../../img/minecraft__glowstone.png" width="32" height="32" alt="">Glowstone</span></td>
+<td><span class="chip" title="Glowstone Dust"><img src="../../img/minecraft__glowstone_dust.png" width="32" height="32" alt="">Glowstone Dust ×4</span></td>
+<td>3 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Gravel"><img src="../../img/minecraft__gravel.png" width="32" height="32" alt="">Gravel</span></td>
+<td><span class="chip" title="Sand"><img src="../../img/minecraft__sand.png" width="32" height="32" alt="">Sand</span> <span class="chip" title="Flint"><img src="../../img/minecraft__flint.png" width="32" height="32" alt="">Flint</span> <small>(15%)</small></td>
+<td>3 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Block of Quartz"><img src="../../img/minecraft__quartz_block.png" width="32" height="32" alt="">Block of Quartz</span></td>
+<td><span class="chip" title="Nether Quartz"><img src="../../img/minecraft__quartz.png" width="32" height="32" alt="">Nether Quartz ×4</span></td>
+<td>3 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Sandstone"><img src="../../img/minecraft__sandstone.png" width="32" height="32" alt="">Sandstone</span></td>
+<td><span class="chip" title="Sand"><img src="../../img/minecraft__sand.png" width="32" height="32" alt="">Sand ×4</span></td>
+<td>3 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Stone"><img src="../../img/minecraft__stone.png" width="32" height="32" alt="">Stone</span></td>
+<td><span class="chip" title="Cobblestone"><img src="../../img/minecraft__cobblestone.png" width="32" height="32" alt="">Cobblestone</span></td>
+<td>2 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Wool"><img src="../../img/minecraft__white_wool.png" width="32" height="32" alt="">Any Wool</span></td>
+<td><span class="chip" title="String"><img src="../../img/minecraft__string.png" width="32" height="32" alt="">String ×4</span></td>
+<td>3 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Ashen Soil"><img src="../../img/fractured_realms__ashen_soil.png" width="32" height="32" alt="">Ashen Soil</span> <small>¹</small></td>
+<td><span class="chip" title="Ash Dust"><img src="../../img/fractured_realms__ash_dust.png" width="32" height="32" alt="">Ash Dust ×2</span> <span class="chip" title="Ash Berry"><img src="../../img/fractured_realms__ash_berry.png" width="32" height="32" alt="">Ash Berry</span> <small>(5%)</small></td>
+<td>3 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Charred Bone"><img src="../../img/fractured_realms__charred_bone.png" width="32" height="32" alt="">Charred Bone</span> <small>¹</small></td>
+<td><span class="chip" title="Bone Ash"><img src="../../img/fractured_realms__bone_ash.png" width="32" height="32" alt="">Bone Ash ×4</span></td>
+<td>3 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Charred Coal"><img src="../../img/fractured_realms__charred_coal.png" width="32" height="32" alt="">Charred Coal</span> <small>¹</small></td>
+<td><span class="chip" title="Ash Dust"><img src="../../img/fractured_realms__ash_dust.png" width="32" height="32" alt="">Ash Dust ×3</span></td>
+<td>3 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Cobbled Fractured Stone"><img src="../../img/fractured_realms__cobbled_fractured_stone.png" width="32" height="32" alt="">Cobbled Fractured Stone</span> <small>¹</small></td>
+<td><span class="chip" title="Fracture Dust"><img src="../../img/fractured_realms__fracture_dust.png" width="32" height="32" alt="">Fracture Dust ×2</span> <span class="chip" title="Fracture Shard"><img src="../../img/fractured_realms__fracture_shard.png" width="32" height="32" alt="">Fracture Shard</span> <small>(10%)</small></td>
+<td>4 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Deep Aetherium Ore"><img src="../../img/fractured_realms__deep_aetherium_ore.png" width="32" height="32" alt="">Deep Aetherium Ore</span> <small>¹</small></td>
+<td><span class="chip" title="Raw Aetherium"><img src="../../img/fractured_realms__raw_aetherium.png" width="32" height="32" alt="">Raw Aetherium ×2</span> <span class="chip" title="Aetherium Dust"><img src="../../img/fractured_realms__aetherium_dust.png" width="32" height="32" alt="">Aetherium Dust</span> <small>(35%)</small></td>
+<td>9 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Deep Bloodstone Ore"><img src="../../img/fractured_realms__deep_bloodstone_ore.png" width="32" height="32" alt="">Deep Bloodstone Ore</span> <small>¹</small></td>
+<td><span class="chip" title="Bloodstone"><img src="../../img/fractured_realms__bloodstone.png" width="32" height="32" alt="">Bloodstone ×2</span> <span class="chip" title="Bloodstone Shard"><img src="../../img/fractured_realms__bloodstone_shard.png" width="32" height="32" alt="">Bloodstone Shard ×2</span> <small>(60%)</small></td>
+<td>9 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Deep Echo Silver Ore"><img src="../../img/fractured_realms__deep_echo_silver_ore.png" width="32" height="32" alt="">Deep Echo Silver Ore</span> <small>¹</small></td>
+<td><span class="chip" title="Raw Echo Silver"><img src="../../img/fractured_realms__raw_echo_silver.png" width="32" height="32" alt="">Raw Echo Silver ×2</span> <span class="chip" title="Echo Silver Dust"><img src="../../img/fractured_realms__echo_silver_dust.png" width="32" height="32" alt="">Echo Silver Dust</span> <small>(35%)</small></td>
+<td>9 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Deep Rift Crystal Ore"><img src="../../img/fractured_realms__deep_rift_crystal_ore.png" width="32" height="32" alt="">Deep Rift Crystal Ore</span> <small>¹</small></td>
+<td><span class="chip" title="Rift Crystal"><img src="../../img/fractured_realms__rift_crystal.png" width="32" height="32" alt="">Rift Crystal ×2</span> <span class="chip" title="Rift Crystal Shard"><img src="../../img/fractured_realms__rift_crystal_shard.png" width="32" height="32" alt="">Rift Crystal Shard ×2</span> <small>(60%)</small></td>
+<td>9 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Deep Soot Iron Ore"><img src="../../img/fractured_realms__deep_soot_iron_ore.png" width="32" height="32" alt="">Deep Soot Iron Ore</span> <small>¹</small></td>
+<td><span class="chip" title="Raw Soot Iron"><img src="../../img/fractured_realms__raw_soot_iron.png" width="32" height="32" alt="">Raw Soot Iron ×2</span> <span class="chip" title="Soot Iron Dust"><img src="../../img/fractured_realms__soot_iron_dust.png" width="32" height="32" alt="">Soot Iron Dust</span> <small>(35%)</small></td>
+<td>9 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Deep Voidsteel Ore"><img src="../../img/fractured_realms__deep_voidsteel_ore.png" width="32" height="32" alt="">Deep Voidsteel Ore</span> <small>¹</small></td>
+<td><span class="chip" title="Raw Voidsteel"><img src="../../img/fractured_realms__raw_voidsteel.png" width="32" height="32" alt="">Raw Voidsteel ×2</span> <span class="chip" title="Voidsteel Dust"><img src="../../img/fractured_realms__voidsteel_dust.png" width="32" height="32" alt="">Voidsteel Dust</span> <small>(35%)</small></td>
+<td>9 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Fractured Stone"><img src="../../img/fractured_realms__fractured_stone.png" width="32" height="32" alt="">Fractured Stone</span> <small>¹</small></td>
+<td><span class="chip" title="Cobbled Fractured Stone"><img src="../../img/fractured_realms__cobbled_fractured_stone.png" width="32" height="32" alt="">Cobbled Fractured Stone</span> <span class="chip" title="Fracture Dust"><img src="../../img/fractured_realms__fracture_dust.png" width="32" height="32" alt="">Fracture Dust</span> <small>(20%)</small></td>
+<td>3 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Ash Quartz"><img src="../../img/fractured_realms__ash_quartz.png" width="32" height="32" alt="">Ash Quartz</span> <small>¹</small></td>
+<td><span class="chip" title="Ash Quartz Dust"><img src="../../img/fractured_realms__ash_quartz_dust.png" width="32" height="32" alt="">Ash Quartz Dust ×2</span></td>
+<td>5 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Bloodstone"><img src="../../img/fractured_realms__bloodstone.png" width="32" height="32" alt="">Bloodstone</span> <small>¹</small></td>
+<td><span class="chip" title="Bloodstone Dust"><img src="../../img/fractured_realms__bloodstone_dust.png" width="32" height="32" alt="">Bloodstone Dust ×2</span></td>
+<td>5 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Celestine"><img src="../../img/fractured_realms__celestine.png" width="32" height="32" alt="">Celestine</span> <small>¹</small></td>
+<td><span class="chip" title="Celestine Dust"><img src="../../img/fractured_realms__celestine_dust.png" width="32" height="32" alt="">Celestine Dust ×2</span></td>
+<td>5 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Cryonite"><img src="../../img/fractured_realms__cryonite.png" width="32" height="32" alt="">Cryonite</span> <small>¹</small></td>
+<td><span class="chip" title="Cryonite Dust"><img src="../../img/fractured_realms__cryonite_dust.png" width="32" height="32" alt="">Cryonite Dust ×2</span></td>
+<td>5 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Rift Crystal"><img src="../../img/fractured_realms__rift_crystal.png" width="32" height="32" alt="">Rift Crystal</span> <small>¹</small></td>
+<td><span class="chip" title="Rift Crystal Dust"><img src="../../img/fractured_realms__rift_crystal_dust.png" width="32" height="32" alt="">Rift Crystal Dust ×2</span></td>
+<td>5 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Sunstone"><img src="../../img/fractured_realms__sunstone.png" width="32" height="32" alt="">Sunstone</span> <small>¹</small></td>
+<td><span class="chip" title="Sunstone Dust"><img src="../../img/fractured_realms__sunstone_dust.png" width="32" height="32" alt="">Sunstone Dust ×2</span></td>
+<td>5 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Verdite"><img src="../../img/fractured_realms__verdite.png" width="32" height="32" alt="">Verdite</span> <small>¹</small></td>
+<td><span class="chip" title="Verdite Dust"><img src="../../img/fractured_realms__verdite_dust.png" width="32" height="32" alt="">Verdite Dust ×2</span></td>
+<td>5 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Voidshard"><img src="../../img/fractured_realms__voidshard.png" width="32" height="32" alt="">Voidshard</span> <small>¹</small></td>
+<td><span class="chip" title="Voidshard Dust"><img src="../../img/fractured_realms__voidshard_dust.png" width="32" height="32" alt="">Voidshard Dust ×2</span></td>
+<td>5 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Aetherium Ingot"><img src="../../img/fractured_realms__aetherium_ingot.png" width="32" height="32" alt="">Aetherium Ingot</span> <small>¹</small></td>
+<td><span class="chip" title="Aetherium Dust"><img src="../../img/fractured_realms__aetherium_dust.png" width="32" height="32" alt="">Aetherium Dust</span></td>
+<td>4 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Echo Silver Ingot"><img src="../../img/fractured_realms__echo_silver_ingot.png" width="32" height="32" alt="">Echo Silver Ingot</span> <small>¹</small></td>
+<td><span class="chip" title="Echo Silver Dust"><img src="../../img/fractured_realms__echo_silver_dust.png" width="32" height="32" alt="">Echo Silver Dust</span></td>
+<td>4 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Emberite Ingot"><img src="../../img/fractured_realms__emberite_ingot.png" width="32" height="32" alt="">Emberite Ingot</span> <small>¹</small></td>
+<td><span class="chip" title="Emberite Dust"><img src="../../img/fractured_realms__emberite_dust.png" width="32" height="32" alt="">Emberite Dust</span></td>
+<td>4 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Glacium Ingot"><img src="../../img/fractured_realms__glacium_ingot.png" width="32" height="32" alt="">Glacium Ingot</span> <small>¹</small></td>
+<td><span class="chip" title="Glacium Dust"><img src="../../img/fractured_realms__glacium_dust.png" width="32" height="32" alt="">Glacium Dust</span></td>
+<td>4 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Infernium Ingot"><img src="../../img/fractured_realms__infernium_ingot.png" width="32" height="32" alt="">Infernium Ingot</span> <small>¹</small></td>
+<td><span class="chip" title="Infernium Dust"><img src="../../img/fractured_realms__infernium_dust.png" width="32" height="32" alt="">Infernium Dust</span></td>
+<td>4 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Mossgold Ingot"><img src="../../img/fractured_realms__mossgold_ingot.png" width="32" height="32" alt="">Mossgold Ingot</span> <small>¹</small></td>
+<td><span class="chip" title="Mossgold Dust"><img src="../../img/fractured_realms__mossgold_dust.png" width="32" height="32" alt="">Mossgold Dust</span></td>
+<td>4 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Soot Iron Ingot"><img src="../../img/fractured_realms__soot_iron_ingot.png" width="32" height="32" alt="">Soot Iron Ingot</span> <small>¹</small></td>
+<td><span class="chip" title="Soot Iron Dust"><img src="../../img/fractured_realms__soot_iron_dust.png" width="32" height="32" alt="">Soot Iron Dust</span></td>
+<td>4 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Starmetal Ingot"><img src="../../img/fractured_realms__starmetal_ingot.png" width="32" height="32" alt="">Starmetal Ingot</span> <small>¹</small></td>
+<td><span class="chip" title="Starmetal Dust"><img src="../../img/fractured_realms__starmetal_dust.png" width="32" height="32" alt="">Starmetal Dust</span></td>
+<td>4 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Voidsteel Ingot"><img src="../../img/fractured_realms__voidsteel_ingot.png" width="32" height="32" alt="">Voidsteel Ingot</span> <small>¹</small></td>
+<td><span class="chip" title="Voidsteel Dust"><img src="../../img/fractured_realms__voidsteel_dust.png" width="32" height="32" alt="">Voidsteel Dust</span></td>
+<td>4 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Obsidian Shard"><img src="../../img/fractured_realms__obsidian_shard.png" width="32" height="32" alt="">Obsidian Shard</span> <small>¹</small></td>
+<td><span class="chip" title="Fracture Dust"><img src="../../img/fractured_realms__fracture_dust.png" width="32" height="32" alt="">Fracture Dust ×3</span></td>
+<td>5 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Ash Quartz Ore"><img src="../../img/fractured_realms__ash_quartz_ore.png" width="32" height="32" alt="">Ash Quartz Ore</span> <small>¹</small></td>
+<td><span class="chip" title="Ash Quartz"><img src="../../img/fractured_realms__ash_quartz.png" width="32" height="32" alt="">Ash Quartz ×2</span> <span class="chip" title="Ash Quartz Shard"><img src="../../img/fractured_realms__ash_quartz_shard.png" width="32" height="32" alt="">Ash Quartz Shard ×2</span> <small>(50%)</small></td>
+<td>8 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Bloodstone Ore"><img src="../../img/fractured_realms__bloodstone_ore.png" width="32" height="32" alt="">Bloodstone Ore</span> <small>¹</small></td>
+<td><span class="chip" title="Bloodstone"><img src="../../img/fractured_realms__bloodstone.png" width="32" height="32" alt="">Bloodstone ×2</span> <span class="chip" title="Bloodstone Shard"><img src="../../img/fractured_realms__bloodstone_shard.png" width="32" height="32" alt="">Bloodstone Shard ×2</span> <small>(50%)</small></td>
+<td>8 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Celestine Ore"><img src="../../img/fractured_realms__celestine_ore.png" width="32" height="32" alt="">Celestine Ore</span> <small>¹</small></td>
+<td><span class="chip" title="Celestine"><img src="../../img/fractured_realms__celestine.png" width="32" height="32" alt="">Celestine ×2</span> <span class="chip" title="Celestine Shard"><img src="../../img/fractured_realms__celestine_shard.png" width="32" height="32" alt="">Celestine Shard ×2</span> <small>(50%)</small></td>
+<td>8 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Cryonite Ore"><img src="../../img/fractured_realms__cryonite_ore.png" width="32" height="32" alt="">Cryonite Ore</span> <small>¹</small></td>
+<td><span class="chip" title="Cryonite"><img src="../../img/fractured_realms__cryonite.png" width="32" height="32" alt="">Cryonite ×2</span> <span class="chip" title="Cryonite Shard"><img src="../../img/fractured_realms__cryonite_shard.png" width="32" height="32" alt="">Cryonite Shard ×2</span> <small>(50%)</small></td>
+<td>8 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Echo Silver Ore"><img src="../../img/fractured_realms__echo_silver_ore.png" width="32" height="32" alt="">Echo Silver Ore</span> <small>¹</small></td>
+<td><span class="chip" title="Raw Echo Silver"><img src="../../img/fractured_realms__raw_echo_silver.png" width="32" height="32" alt="">Raw Echo Silver ×2</span> <span class="chip" title="Echo Silver Dust"><img src="../../img/fractured_realms__echo_silver_dust.png" width="32" height="32" alt="">Echo Silver Dust</span> <small>(25%)</small></td>
+<td>8 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Emberite Ore"><img src="../../img/fractured_realms__emberite_ore.png" width="32" height="32" alt="">Emberite Ore</span> <small>¹</small></td>
+<td><span class="chip" title="Raw Emberite"><img src="../../img/fractured_realms__raw_emberite.png" width="32" height="32" alt="">Raw Emberite ×2</span> <span class="chip" title="Emberite Dust"><img src="../../img/fractured_realms__emberite_dust.png" width="32" height="32" alt="">Emberite Dust</span> <small>(25%)</small></td>
+<td>8 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Glacium Ore"><img src="../../img/fractured_realms__glacium_ore.png" width="32" height="32" alt="">Glacium Ore</span> <small>¹</small></td>
+<td><span class="chip" title="Raw Glacium"><img src="../../img/fractured_realms__raw_glacium.png" width="32" height="32" alt="">Raw Glacium ×2</span> <span class="chip" title="Glacium Dust"><img src="../../img/fractured_realms__glacium_dust.png" width="32" height="32" alt="">Glacium Dust</span> <small>(25%)</small></td>
+<td>8 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Infernium Ore"><img src="../../img/fractured_realms__infernium_ore.png" width="32" height="32" alt="">Infernium Ore</span> <small>¹</small></td>
+<td><span class="chip" title="Raw Infernium"><img src="../../img/fractured_realms__raw_infernium.png" width="32" height="32" alt="">Raw Infernium ×2</span> <span class="chip" title="Infernium Dust"><img src="../../img/fractured_realms__infernium_dust.png" width="32" height="32" alt="">Infernium Dust</span> <small>(25%)</small></td>
+<td>8 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Mossgold Ore"><img src="../../img/fractured_realms__mossgold_ore.png" width="32" height="32" alt="">Mossgold Ore</span> <small>¹</small></td>
+<td><span class="chip" title="Raw Mossgold"><img src="../../img/fractured_realms__raw_mossgold.png" width="32" height="32" alt="">Raw Mossgold ×2</span> <span class="chip" title="Mossgold Dust"><img src="../../img/fractured_realms__mossgold_dust.png" width="32" height="32" alt="">Mossgold Dust</span> <small>(25%)</small></td>
+<td>8 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Soot Iron Ore"><img src="../../img/fractured_realms__soot_iron_ore.png" width="32" height="32" alt="">Soot Iron Ore</span> <small>¹</small></td>
+<td><span class="chip" title="Raw Soot Iron"><img src="../../img/fractured_realms__raw_soot_iron.png" width="32" height="32" alt="">Raw Soot Iron ×2</span> <span class="chip" title="Soot Iron Dust"><img src="../../img/fractured_realms__soot_iron_dust.png" width="32" height="32" alt="">Soot Iron Dust</span> <small>(25%)</small></td>
+<td>8 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Starmetal Ore"><img src="../../img/fractured_realms__starmetal_ore.png" width="32" height="32" alt="">Starmetal Ore</span> <small>¹</small></td>
+<td><span class="chip" title="Raw Starmetal"><img src="../../img/fractured_realms__raw_starmetal.png" width="32" height="32" alt="">Raw Starmetal ×2</span> <span class="chip" title="Starmetal Dust"><img src="../../img/fractured_realms__starmetal_dust.png" width="32" height="32" alt="">Starmetal Dust</span> <small>(25%)</small></td>
+<td>8 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Sunstone Ore"><img src="../../img/fractured_realms__sunstone_ore.png" width="32" height="32" alt="">Sunstone Ore</span> <small>¹</small></td>
+<td><span class="chip" title="Sunstone"><img src="../../img/fractured_realms__sunstone.png" width="32" height="32" alt="">Sunstone ×2</span> <span class="chip" title="Sunstone Shard"><img src="../../img/fractured_realms__sunstone_shard.png" width="32" height="32" alt="">Sunstone Shard ×2</span> <small>(50%)</small></td>
+<td>8 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Verdite Ore"><img src="../../img/fractured_realms__verdite_ore.png" width="32" height="32" alt="">Verdite Ore</span> <small>¹</small></td>
+<td><span class="chip" title="Verdite"><img src="../../img/fractured_realms__verdite.png" width="32" height="32" alt="">Verdite ×2</span> <span class="chip" title="Verdite Shard"><img src="../../img/fractured_realms__verdite_shard.png" width="32" height="32" alt="">Verdite Shard ×2</span> <small>(50%)</small></td>
+<td>8 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Voidshard Ore"><img src="../../img/fractured_realms__voidshard_ore.png" width="32" height="32" alt="">Voidshard Ore</span> <small>¹</small></td>
+<td><span class="chip" title="Voidshard"><img src="../../img/fractured_realms__voidshard.png" width="32" height="32" alt="">Voidshard ×2</span> <span class="chip" title="Voidshard Shard"><img src="../../img/fractured_realms__voidshard_shard.png" width="32" height="32" alt="">Voidshard Shard ×2</span> <small>(50%)</small></td>
+<td>8 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Raw Aetherium"><img src="../../img/fractured_realms__raw_aetherium.png" width="32" height="32" alt="">Raw Aetherium</span> <small>¹</small></td>
+<td><span class="chip" title="Aetherium Dust"><img src="../../img/fractured_realms__aetherium_dust.png" width="32" height="32" alt="">Aetherium Dust ×2</span> <span class="chip" title="Aetherium Nugget"><img src="../../img/fractured_realms__aetherium_nugget.png" width="32" height="32" alt="">Aetherium Nugget ×3</span> <small>(35%)</small></td>
+<td>6 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Raw Echo Silver"><img src="../../img/fractured_realms__raw_echo_silver.png" width="32" height="32" alt="">Raw Echo Silver</span> <small>¹</small></td>
+<td><span class="chip" title="Echo Silver Dust"><img src="../../img/fractured_realms__echo_silver_dust.png" width="32" height="32" alt="">Echo Silver Dust ×2</span> <span class="chip" title="Echo Silver Nugget"><img src="../../img/fractured_realms__echo_silver_nugget.png" width="32" height="32" alt="">Echo Silver Nugget ×3</span> <small>(35%)</small></td>
+<td>6 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Raw Emberite"><img src="../../img/fractured_realms__raw_emberite.png" width="32" height="32" alt="">Raw Emberite</span> <small>¹</small></td>
+<td><span class="chip" title="Emberite Dust"><img src="../../img/fractured_realms__emberite_dust.png" width="32" height="32" alt="">Emberite Dust ×2</span> <span class="chip" title="Emberite Nugget"><img src="../../img/fractured_realms__emberite_nugget.png" width="32" height="32" alt="">Emberite Nugget ×3</span> <small>(35%)</small></td>
+<td>6 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Raw Glacium"><img src="../../img/fractured_realms__raw_glacium.png" width="32" height="32" alt="">Raw Glacium</span> <small>¹</small></td>
+<td><span class="chip" title="Glacium Dust"><img src="../../img/fractured_realms__glacium_dust.png" width="32" height="32" alt="">Glacium Dust ×2</span> <span class="chip" title="Glacium Nugget"><img src="../../img/fractured_realms__glacium_nugget.png" width="32" height="32" alt="">Glacium Nugget ×3</span> <small>(35%)</small></td>
+<td>6 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Raw Infernium"><img src="../../img/fractured_realms__raw_infernium.png" width="32" height="32" alt="">Raw Infernium</span> <small>¹</small></td>
+<td><span class="chip" title="Infernium Dust"><img src="../../img/fractured_realms__infernium_dust.png" width="32" height="32" alt="">Infernium Dust ×2</span> <span class="chip" title="Infernium Nugget"><img src="../../img/fractured_realms__infernium_nugget.png" width="32" height="32" alt="">Infernium Nugget ×3</span> <small>(35%)</small></td>
+<td>6 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Raw Mossgold"><img src="../../img/fractured_realms__raw_mossgold.png" width="32" height="32" alt="">Raw Mossgold</span> <small>¹</small></td>
+<td><span class="chip" title="Mossgold Dust"><img src="../../img/fractured_realms__mossgold_dust.png" width="32" height="32" alt="">Mossgold Dust ×2</span> <span class="chip" title="Mossgold Nugget"><img src="../../img/fractured_realms__mossgold_nugget.png" width="32" height="32" alt="">Mossgold Nugget ×3</span> <small>(35%)</small></td>
+<td>6 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Raw Soot Iron"><img src="../../img/fractured_realms__raw_soot_iron.png" width="32" height="32" alt="">Raw Soot Iron</span> <small>¹</small></td>
+<td><span class="chip" title="Soot Iron Dust"><img src="../../img/fractured_realms__soot_iron_dust.png" width="32" height="32" alt="">Soot Iron Dust ×2</span> <span class="chip" title="Soot Iron Nugget"><img src="../../img/fractured_realms__soot_iron_nugget.png" width="32" height="32" alt="">Soot Iron Nugget ×3</span> <small>(35%)</small></td>
+<td>6 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Raw Starmetal"><img src="../../img/fractured_realms__raw_starmetal.png" width="32" height="32" alt="">Raw Starmetal</span> <small>¹</small></td>
+<td><span class="chip" title="Starmetal Dust"><img src="../../img/fractured_realms__starmetal_dust.png" width="32" height="32" alt="">Starmetal Dust ×2</span> <span class="chip" title="Starmetal Nugget"><img src="../../img/fractured_realms__starmetal_nugget.png" width="32" height="32" alt="">Starmetal Nugget ×3</span> <small>(35%)</small></td>
+<td>6 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Raw Voidsteel"><img src="../../img/fractured_realms__raw_voidsteel.png" width="32" height="32" alt="">Raw Voidsteel</span> <small>¹</small></td>
+<td><span class="chip" title="Voidsteel Dust"><img src="../../img/fractured_realms__voidsteel_dust.png" width="32" height="32" alt="">Voidsteel Dust ×2</span> <span class="chip" title="Voidsteel Nugget"><img src="../../img/fractured_realms__voidsteel_nugget.png" width="32" height="32" alt="">Voidsteel Nugget ×3</span> <small>(35%)</small></td>
+<td>6 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Frostine Ore"><img src="../../img/sonic_engineering__frostine_ore.png" width="32" height="32" alt="">Any Frostine Ore</span></td>
+<td><span class="chip" title="Frostine Shard"><img src="../../img/sonic_engineering__frostine_shard.png" width="32" height="32" alt="">Frostine Shard ×2</span> <span class="chip" title="Frostine Dust"><img src="../../img/sonic_engineering__frostine_dust.png" width="32" height="32" alt="">Frostine Dust</span> <small>(50%)</small></td>
+<td>8 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Frostine Gem"><img src="../../img/sonic_engineering__frostine_shard.png" width="32" height="32" alt="">Any Frostine Gem</span></td>
+<td><span class="chip" title="Frostine Dust"><img src="../../img/sonic_engineering__frostine_dust.png" width="32" height="32" alt="">Frostine Dust ×2</span></td>
+<td>5 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Glowstone"><img src="../../img/minecraft__glowstone.png" width="32" height="32" alt="">Glowstone</span></td>
+<td><span class="chip" title="Glowstone Dust"><img src="../../img/minecraft__glowstone_dust.png" width="32" height="32" alt="">Glowstone Dust ×4</span></td>
+<td>3 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Gold Ingot"><img src="../../img/minecraft__gold_ingot.png" width="32" height="32" alt="">Any Gold Ingot</span></td>
+<td><span class="chip" title="Gold Dust"><img src="../../img/sonic_engineering__gold_dust.png" width="32" height="32" alt="">Gold Dust</span></td>
+<td>4 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Gold Ore"><img src="../../img/minecraft__gold_ore.png" width="32" height="32" alt="">Any Gold Ore</span></td>
+<td><span class="chip" title="Gold Dust"><img src="../../img/sonic_engineering__gold_dust.png" width="32" height="32" alt="">Gold Dust ×2</span> <span class="chip" title="Cobblestone"><img src="../../img/minecraft__cobblestone.png" width="32" height="32" alt="">Cobblestone</span> <small>(15%)</small></td>
+<td>7 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Gravels"><img src="../../img/minecraft__gravel.png" width="32" height="32" alt="">Any Gravels</span></td>
+<td><span class="chip" title="Sand"><img src="../../img/minecraft__sand.png" width="32" height="32" alt="">Sand</span> <span class="chip" title="Flint"><img src="../../img/minecraft__flint.png" width="32" height="32" alt="">Flint</span> <small>(10%)</small></td>
+<td>3 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Iron Ingot"><img src="../../img/minecraft__iron_ingot.png" width="32" height="32" alt="">Any Iron Ingot</span></td>
+<td><span class="chip" title="Iron Dust"><img src="../../img/sonic_engineering__iron_dust.png" width="32" height="32" alt="">Iron Dust</span></td>
+<td>4 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Iron Ore"><img src="../../img/minecraft__iron_ore.png" width="32" height="32" alt="">Any Iron Ore</span></td>
+<td><span class="chip" title="Iron Dust"><img src="../../img/sonic_engineering__iron_dust.png" width="32" height="32" alt="">Iron Dust ×2</span> <span class="chip" title="Cobblestone"><img src="../../img/minecraft__cobblestone.png" width="32" height="32" alt="">Cobblestone</span> <small>(15%)</small></td>
+<td>7 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Lapis Ore"><img src="../../img/minecraft__lapis_ore.png" width="32" height="32" alt="">Any Lapis Ore</span></td>
+<td><span class="chip" title="Lapis Lazuli"><img src="../../img/minecraft__lapis_lazuli.png" width="32" height="32" alt="">Lapis Lazuli ×10</span></td>
+<td>7 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Nebulite Gem"><img src="../../img/sonic_engineering__nebulite_gem.png" width="32" height="32" alt="">Any Nebulite Gem</span></td>
+<td><span class="chip" title="Nebulite Dust"><img src="../../img/sonic_engineering__nebulite_dust.png" width="32" height="32" alt="">Nebulite Dust ×2</span></td>
+<td>5 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Nebulite Ore"><img src="../../img/sonic_engineering__nebulite_ore.png" width="32" height="32" alt="">Any Nebulite Ore</span></td>
+<td><span class="chip" title="Nebulite Gem"><img src="../../img/sonic_engineering__nebulite_gem.png" width="32" height="32" alt="">Nebulite Gem ×2</span> <span class="chip" title="Nebulite Dust"><img src="../../img/sonic_engineering__nebulite_dust.png" width="32" height="32" alt="">Nebulite Dust</span> <small>(50%)</small></td>
+<td>8 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Quartz Ore"><img src="../../img/minecraft__nether_quartz_ore.png" width="32" height="32" alt="">Any Quartz Ore</span></td>
+<td><span class="chip" title="Nether Quartz"><img src="../../img/minecraft__quartz.png" width="32" height="32" alt="">Nether Quartz ×3</span></td>
+<td>7 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Raw Cobaltine"><img src="../../img/sonic_engineering__raw_cobaltine.png" width="32" height="32" alt="">Raw Cobaltine</span></td>
+<td><span class="chip" title="Cobaltine Dust"><img src="../../img/sonic_engineering__cobaltine_dust.png" width="32" height="32" alt="">Cobaltine Dust ×2</span></td>
+<td>5 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Raw Copper"><img src="../../img/minecraft__raw_copper.png" width="32" height="32" alt="">Any Raw Copper</span></td>
+<td><span class="chip" title="Copper Dust"><img src="../../img/sonic_engineering__copper_dust.png" width="32" height="32" alt="">Copper Dust</span> <span class="chip" title="Copper Dust"><img src="../../img/sonic_engineering__copper_dust.png" width="32" height="32" alt="">Copper Dust</span> <small>(50%)</small></td>
+<td>5 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Raw Gold"><img src="../../img/minecraft__raw_gold.png" width="32" height="32" alt="">Any Raw Gold</span></td>
+<td><span class="chip" title="Gold Dust"><img src="../../img/sonic_engineering__gold_dust.png" width="32" height="32" alt="">Gold Dust</span> <span class="chip" title="Gold Dust"><img src="../../img/sonic_engineering__gold_dust.png" width="32" height="32" alt="">Gold Dust</span> <small>(50%)</small></td>
+<td>5 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Raw Iron"><img src="../../img/minecraft__raw_iron.png" width="32" height="32" alt="">Any Raw Iron</span></td>
+<td><span class="chip" title="Iron Dust"><img src="../../img/sonic_engineering__iron_dust.png" width="32" height="32" alt="">Iron Dust</span> <span class="chip" title="Iron Dust"><img src="../../img/sonic_engineering__iron_dust.png" width="32" height="32" alt="">Iron Dust</span> <small>(50%)</small></td>
+<td>5 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Raw Resonite"><img src="../../img/sonic_engineering__raw_resonite.png" width="32" height="32" alt="">Raw Resonite</span></td>
+<td><span class="chip" title="Resonite Dust"><img src="../../img/sonic_engineering__resonite_dust.png" width="32" height="32" alt="">Resonite Dust ×2</span> <span class="chip" title="Resonite Nugget"><img src="../../img/sonic_engineering__resonite_nugget.png" width="32" height="32" alt="">Resonite Nugget ×3</span> <small>(35%)</small></td>
+<td>5 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Raw Scorchite"><img src="../../img/sonic_engineering__raw_scorchite.png" width="32" height="32" alt="">Raw Scorchite</span></td>
+<td><span class="chip" title="Scorchite Dust"><img src="../../img/sonic_engineering__scorchite_dust.png" width="32" height="32" alt="">Scorchite Dust ×2</span></td>
+<td>5 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Raw Viridium"><img src="../../img/sonic_engineering__raw_viridium.png" width="32" height="32" alt="">Raw Viridium</span></td>
+<td><span class="chip" title="Viridium Dust"><img src="../../img/sonic_engineering__viridium_dust.png" width="32" height="32" alt="">Viridium Dust ×2</span></td>
+<td>5 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Redstone Ore"><img src="../../img/minecraft__redstone_ore.png" width="32" height="32" alt="">Any Redstone Ore</span></td>
+<td><span class="chip" title="Redstone Dust"><img src="../../img/minecraft__redstone.png" width="32" height="32" alt="">Redstone Dust ×8</span></td>
+<td>7 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Resonant Alloy Ingot"><img src="../../img/sonic_engineering__resonant_alloy.png" width="32" height="32" alt="">Any Resonant Alloy Ingot</span></td>
+<td><span class="chip" title="Resonant Dust"><img src="../../img/sonic_engineering__resonant_dust.png" width="32" height="32" alt="">Resonant Dust</span></td>
+<td>4 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Resonite Ingot"><img src="../../img/sonic_engineering__resonite_ingot.png" width="32" height="32" alt="">Any Resonite Ingot</span></td>
+<td><span class="chip" title="Resonite Dust"><img src="../../img/sonic_engineering__resonite_dust.png" width="32" height="32" alt="">Resonite Dust</span></td>
+<td>4 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Resonite Ore"><img src="../../img/sonic_engineering__resonite_ore.png" width="32" height="32" alt="">Any Resonite Ore</span></td>
+<td><span class="chip" title="Raw Resonite"><img src="../../img/sonic_engineering__raw_resonite.png" width="32" height="32" alt="">Raw Resonite ×2</span> <span class="chip" title="Resonite Dust"><img src="../../img/sonic_engineering__resonite_dust.png" width="32" height="32" alt="">Resonite Dust</span> <small>(30%)</small></td>
+<td>7 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Scorchite Ingot"><img src="../../img/sonic_engineering__scorchite_ingot.png" width="32" height="32" alt="">Any Scorchite Ingot</span></td>
+<td><span class="chip" title="Scorchite Dust"><img src="../../img/sonic_engineering__scorchite_dust.png" width="32" height="32" alt="">Scorchite Dust</span></td>
+<td>4 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Scorchite Ore"><img src="../../img/sonic_engineering__scorchite_ore.png" width="32" height="32" alt="">Any Scorchite Ore</span></td>
+<td><span class="chip" title="Raw Scorchite"><img src="../../img/sonic_engineering__raw_scorchite.png" width="32" height="32" alt="">Raw Scorchite ×2</span> <span class="chip" title="Scorchite Dust"><img src="../../img/sonic_engineering__scorchite_dust.png" width="32" height="32" alt="">Scorchite Dust</span> <small>(30%)</small></td>
+<td>7 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Stellarite Ore"><img src="../../img/sonic_engineering__stellarite_ore.png" width="32" height="32" alt="">Any Stellarite Ore</span></td>
+<td><span class="chip" title="Stellarite Shard"><img src="../../img/sonic_engineering__stellarite_shard.png" width="32" height="32" alt="">Stellarite Shard ×2</span> <span class="chip" title="Stellarite Shard"><img src="../../img/sonic_engineering__stellarite_shard.png" width="32" height="32" alt="">Stellarite Shard</span> <small>(40%)</small></td>
+<td>9 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Viridium Ingot"><img src="../../img/sonic_engineering__viridium_ingot.png" width="32" height="32" alt="">Any Viridium Ingot</span></td>
+<td><span class="chip" title="Viridium Dust"><img src="../../img/sonic_engineering__viridium_dust.png" width="32" height="32" alt="">Viridium Dust</span></td>
+<td>4 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Viridium Ore"><img src="../../img/sonic_engineering__viridium_ore.png" width="32" height="32" alt="">Any Viridium Ore</span></td>
+<td><span class="chip" title="Raw Viridium"><img src="../../img/sonic_engineering__raw_viridium.png" width="32" height="32" alt="">Raw Viridium ×2</span> <span class="chip" title="Viridium Dust"><img src="../../img/sonic_engineering__viridium_dust.png" width="32" height="32" alt="">Viridium Dust</span> <small>(30%)</small></td>
+<td>7 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Voltite Gem"><img src="../../img/sonic_engineering__voltite_crystal.png" width="32" height="32" alt="">Any Voltite Gem</span></td>
+<td><span class="chip" title="Voltite Dust"><img src="../../img/sonic_engineering__voltite_dust.png" width="32" height="32" alt="">Voltite Dust ×2</span></td>
+<td>5 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Voltite Ore"><img src="../../img/sonic_engineering__voltite_ore.png" width="32" height="32" alt="">Any Voltite Ore</span></td>
+<td><span class="chip" title="Voltite Crystal"><img src="../../img/sonic_engineering__voltite_crystal.png" width="32" height="32" alt="">Voltite Crystal ×2</span> <span class="chip" title="Voltite Dust"><img src="../../img/sonic_engineering__voltite_dust.png" width="32" height="32" alt="">Voltite Dust</span> <small>(50%)</small></td>
+<td>8 s</td>
+</tr>
+<tr>
+<td><span class="chip" title="Any Wool"><img src="../../img/minecraft__white_wool.png" width="32" height="32" alt="">Any Wool</span></td>
+<td><span class="chip" title="String"><img src="../../img/minecraft__string.png" width="32" height="32" alt="">String ×4</span></td>
+<td>3 s</td>
+</tr>
+</tbody>
+</table>
+<p>¹ Only when Fractured Realms is installed.</p>
+<p><strong>Recipe</strong></p>
+<table class="craft"><tr><td><img src="../../img/sonic_engineering__resonant_plate.png" width="32" height="32" title="Any Resonant Alloy Plate" alt=""></td><td><img src="../../img/sonic_engineering__sonic_circuit.png" width="32" height="32" title="Sonic Circuit" alt=""></td><td><img src="../../img/sonic_engineering__resonant_plate.png" width="32" height="32" title="Any Resonant Alloy Plate" alt=""></td><td></td><td></td></tr><tr><td><img src="../../img/minecraft__grindstone.png" width="32" height="32" title="Grindstone" alt=""></td><td><img src="../../img/sonic_engineering__machine_casing.png" width="32" height="32" title="Machine Casing" alt=""></td><td><img src="../../img/minecraft__grindstone.png" width="32" height="32" title="Grindstone" alt=""></td><td class="arrow">→</td><td class="res"><img src="../../img/sonic_engineering__sonic_crusher.png" width="48" height="48" alt=""></td></tr><tr><td><img src="../../img/sonic_engineering__resonant_plate.png" width="32" height="32" title="Any Resonant Alloy Plate" alt=""></td><td><img src="../../img/sonic_engineering__sonic_circuit.png" width="32" height="32" title="Sonic Circuit" alt=""></td><td><img src="../../img/sonic_engineering__resonant_plate.png" width="32" height="32" title="Any Resonant Alloy Plate" alt=""></td><td></td><td></td></tr></table>
+<p class="legend"><span class="chip" title="Any Resonant Alloy Plate"><img src="../../img/sonic_engineering__resonant_plate.png" width="20" height="20" alt="">Any Resonant Alloy Plate</span> <span class="chip" title="Grindstone"><img src="../../img/minecraft__grindstone.png" width="20" height="20" alt="">Grindstone</span> <span class="chip" title="Machine Casing"><img src="../../img/sonic_engineering__machine_casing.png" width="20" height="20" alt="">Machine Casing</span> <span class="chip" title="Sonic Circuit"><img src="../../img/sonic_engineering__sonic_circuit.png" width="20" height="20" alt="">Sonic Circuit</span></p>
+
+<h2 id="using-it">Using it<a class="headerlink" href="#using-it" title="Permanent link">&para;</a></h2>
+<p>Put items in the left slot(s); results appear on the right. Hoppers, pipes and other mods can insert into any side and pull the results out.
+Add up to 8 <a href="../logistics.html#speed-upgrades">Speed Upgrades</a> and set each side in the <a href="../logistics.html#side-settings">side settings</a>.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  Back to top
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "..", "features": ["navigation.sections", "navigation.top", "search.highlight", "content.code.copy"], "search": "../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+    
+    
+      <script src="../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+    
+  </body>
+</html>

@@ -1,0 +1,11 @@
+
+.lead { font-size: 1.2em; }
+.chip { display: inline-flex; align-items: center; gap: .3em; white-space: nowrap; }
+.chip img, table.craft img, img.hero { image-rendering: pixelated; }
+img.hero { margin: 0 1em .5em 0; }
+table.craft { border-collapse: separate; border-spacing: 2px; display: inline-table; }
+.md-typeset table.craft td { width: 40px; height: 40px; padding: 2px; text-align: center; vertical-align: middle;
+  background: var(--md-code-bg-color); border: 1px solid var(--md-default-fg-color--lightest); }
+.md-typeset table.craft td.arrow, .md-typeset table.craft td.res { background: none; border: none; font-size: 1.6em; width: 56px; }
+.md-typeset table.craft tr td:nth-child(n+4):not(.arrow):not(.res) { background: none; border: none; }
+p.legend { font-size: .8em; opacity: .85; }
