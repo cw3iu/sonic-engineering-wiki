@@ -49,5 +49,5 @@ nav:
       - "Cells, Magnet, Wrench & Scanner": gear/gadgets.md
   - "Pipes, Upgrades & Sides": logistics.md
   - "Silence & Scanning": sound-control.md
-  - "For Modpack Makers": kubejs.md
+  - "KubeJS": kubejs.md
   - "FAQ": faq.md

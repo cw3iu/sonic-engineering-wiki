@@ -1,4 +1,4 @@
-# For Modpack Makers
+# KubeJS
 
 Sonic Engineering works in any modpack. Every number is in the config, and every recipe can be changed with KubeJS or a datapack.
 
